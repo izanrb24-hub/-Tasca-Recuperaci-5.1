@@ -1,0 +1,12 @@
+Exercici 4 - Expressions XPath sobre Students_enrollment.xml
+
+4.1 count(//student) -> Int64='29'
+4.2 //student[scholarship="Y"]/@idStudent -> AL052, AL058, AL076, AL103, AL118, AL142, AL187, AL025
+4.3 //student[emergencyContactId="NULL"]/email/text() -> logan.cooper045@university.edu, asher.baxter090@university.edu, mia.sullivan010@university.edu, wyatt.sanders025@university.edu, victoria.bailey030@university.edu, lydia.cooper165@university.edu
+4.4 //student[address/province="AZ"]/address/municipality/text() -> Tucson, Chandler
+4.5 //student[@idStudent="AL076"]/identity/name/text() -> Wyatt
+4.6 max(//grade) -> Double='10'
+4.7 min(//grade) -> Double='1.01'
+4.8 count(//student[@idStudent="AL092"]//enrollment) -> Int64='3'
+4.9 //student[@idStudent="AL045"]//enrollment[grade=10]/@idSubject -> AS007, AS008
+4.10 concat('Student: ', (//student[scholarship="Y"]/identity/name/text())[1], ' ', (//student[scholarship="Y"]/identity/surname1/text())[1], ' ', (//student[scholarship="Y"]/identity/surname2/text())[1], ', Location: ', (//student[scholarship="Y"]/address/municipality/text())[1], ' (', (//student[scholarship="Y"]/address/province/text())[1], ')') -> Student: Nora Gallagher Kim, Location: Boston (MA)

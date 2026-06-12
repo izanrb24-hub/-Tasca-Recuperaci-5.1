@@ -1,0 +1,442 @@
+[
+  {
+    "idProfessor": "PR007",
+    "idSubject": "AS001"
+  },
+  {
+    "idProfessor": "PR014",
+    "idSubject": "AS002"
+  },
+  {
+    "idProfessor": "PR021",
+    "idSubject": "AS003"
+  },
+  {
+    "idProfessor": "PR028",
+    "idSubject": "AS004"
+  },
+  {
+    "idProfessor": "PR035",
+    "idSubject": "AS005"
+  },
+  {
+    "idProfessor": "PR042",
+    "idSubject": "AS006"
+  },
+  {
+    "idProfessor": "PR001",
+    "idSubject": "AS007"
+  },
+  {
+    "idProfessor": "PR008",
+    "idSubject": "AS008"
+  },
+  {
+    "idProfessor": "PR015",
+    "idSubject": "AS009"
+  },
+  {
+    "idProfessor": "PR022",
+    "idSubject": "AS010"
+  },
+  {
+    "idProfessor": "PR029",
+    "idSubject": "AS011"
+  },
+  {
+    "idProfessor": "PR036",
+    "idSubject": "AS012"
+  },
+  {
+    "idProfessor": "PR043",
+    "idSubject": "AS013"
+  },
+  {
+    "idProfessor": "PR004",
+    "idSubject": "AS014"
+  },
+  {
+    "idProfessor": "PR011",
+    "idSubject": "AS015"
+  },
+  {
+    "idProfessor": "PR018",
+    "idSubject": "AS016"
+  },
+  {
+    "idProfessor": "PR025",
+    "idSubject": "AS017"
+  },
+  {
+    "idProfessor": "PR032",
+    "idSubject": "AS018"
+  },
+  {
+    "idProfessor": "PR039",
+    "idSubject": "AS019"
+  },
+  {
+    "idProfessor": "PR046",
+    "idSubject": "AS020"
+  },
+  {
+    "idProfessor": "PR005",
+    "idSubject": "AS021"
+  },
+  {
+    "idProfessor": "PR012",
+    "idSubject": "AS022"
+  },
+  {
+    "idProfessor": "PR019",
+    "idSubject": "AS023"
+  },
+  {
+    "idProfessor": "PR026",
+    "idSubject": "AS024"
+  },
+  {
+    "idProfessor": "PR033",
+    "idSubject": "AS025"
+  },
+  {
+    "idProfessor": "PR040",
+    "idSubject": "AS026"
+  },
+  {
+    "idProfessor": "PR047",
+    "idSubject": "AS027"
+  },
+  {
+    "idProfessor": "PR006",
+    "idSubject": "AS028"
+  },
+  {
+    "idProfessor": "PR013",
+    "idSubject": "AS029"
+  },
+  {
+    "idProfessor": "PR020",
+    "idSubject": "AS030"
+  },
+  {
+    "idProfessor": "PR027",
+    "idSubject": "AS031"
+  },
+  {
+    "idProfessor": "PR034",
+    "idSubject": "AS032"
+  },
+  {
+    "idProfessor": "PR041",
+    "idSubject": "AS033"
+  },
+  {
+    "idProfessor": "PR048",
+    "idSubject": "AS034"
+  },
+  {
+    "idProfessor": "PR007",
+    "idSubject": "AS035"
+  },
+  {
+    "idProfessor": "PR014",
+    "idSubject": "AS036"
+  },
+  {
+    "idProfessor": "PR021",
+    "idSubject": "AS037"
+  },
+  {
+    "idProfessor": "PR028",
+    "idSubject": "AS038"
+  },
+  {
+    "idProfessor": "PR035",
+    "idSubject": "AS039"
+  },
+  {
+    "idProfessor": "PR042",
+    "idSubject": "AS040"
+  },
+  {
+    "idProfessor": "PR001",
+    "idSubject": "AS041"
+  },
+  {
+    "idProfessor": "PR008",
+    "idSubject": "AS042"
+  },
+  {
+    "idProfessor": "PR015",
+    "idSubject": "AS043"
+  },
+  {
+    "idProfessor": "PR022",
+    "idSubject": "AS044"
+  },
+  {
+    "idProfessor": "PR029",
+    "idSubject": "AS045"
+  },
+  {
+    "idProfessor": "PR036",
+    "idSubject": "AS046"
+  },
+  {
+    "idProfessor": "PR043",
+    "idSubject": "AS047"
+  },
+  {
+    "idProfessor": "PR004",
+    "idSubject": "AS048"
+  },
+  {
+    "idProfessor": "PR011",
+    "idSubject": "AS049"
+  },
+  {
+    "idProfessor": "PR018",
+    "idSubject": "AS050"
+  },
+  {
+    "idProfessor": "PR025",
+    "idSubject": "AS051"
+  },
+  {
+    "idProfessor": "PR032",
+    "idSubject": "AS052"
+  },
+  {
+    "idProfessor": "PR039",
+    "idSubject": "AS053"
+  },
+  {
+    "idProfessor": "PR046",
+    "idSubject": "AS054"
+  },
+  {
+    "idProfessor": "PR005",
+    "idSubject": "AS055"
+  },
+  {
+    "idProfessor": "PR012",
+    "idSubject": "AS056"
+  },
+  {
+    "idProfessor": "PR019",
+    "idSubject": "AS057"
+  },
+  {
+    "idProfessor": "PR026",
+    "idSubject": "AS058"
+  },
+  {
+    "idProfessor": "PR033",
+    "idSubject": "AS059"
+  },
+  {
+    "idProfessor": "PR040",
+    "idSubject": "AS060"
+  },
+  {
+    "idProfessor": "PR047",
+    "idSubject": "AS061"
+  },
+  {
+    "idProfessor": "PR006",
+    "idSubject": "AS062"
+  },
+  {
+    "idProfessor": "PR013",
+    "idSubject": "AS063"
+  },
+  {
+    "idProfessor": "PR020",
+    "idSubject": "AS064"
+  },
+  {
+    "idProfessor": "PR027",
+    "idSubject": "AS065"
+  },
+  {
+    "idProfessor": "PR034",
+    "idSubject": "AS066"
+  },
+  {
+    "idProfessor": "PR041",
+    "idSubject": "AS067"
+  },
+  {
+    "idProfessor": "PR048",
+    "idSubject": "AS068"
+  },
+  {
+    "idProfessor": "PR007",
+    "idSubject": "AS069"
+  },
+  {
+    "idProfessor": "PR014",
+    "idSubject": "AS070"
+  },
+  {
+    "idProfessor": "PR021",
+    "idSubject": "AS071"
+  },
+  {
+    "idProfessor": "PR028",
+    "idSubject": "AS072"
+  },
+  {
+    "idProfessor": "PR035",
+    "idSubject": "AS073"
+  },
+  {
+    "idProfessor": "PR042",
+    "idSubject": "AS074"
+  },
+  {
+    "idProfessor": "PR001",
+    "idSubject": "AS075"
+  },
+  {
+    "idProfessor": "PR008",
+    "idSubject": "AS076"
+  },
+  {
+    "idProfessor": "PR015",
+    "idSubject": "AS077"
+  },
+  {
+    "idProfessor": "PR022",
+    "idSubject": "AS078"
+  },
+  {
+    "idProfessor": "PR029",
+    "idSubject": "AS079"
+  },
+  {
+    "idProfessor": "PR036",
+    "idSubject": "AS080"
+  },
+  {
+    "idProfessor": "PR043",
+    "idSubject": "AS081"
+  },
+  {
+    "idProfessor": "PR004",
+    "idSubject": "AS082"
+  },
+  {
+    "idProfessor": "PR011",
+    "idSubject": "AS083"
+  },
+  {
+    "idProfessor": "PR018",
+    "idSubject": "AS084"
+  },
+  {
+    "idProfessor": "PR025",
+    "idSubject": "AS085"
+  },
+  {
+    "idProfessor": "PR032",
+    "idSubject": "AS086"
+  },
+  {
+    "idProfessor": "PR039",
+    "idSubject": "AS087"
+  },
+  {
+    "idProfessor": "PR046",
+    "idSubject": "AS088"
+  },
+  {
+    "idProfessor": "PR005",
+    "idSubject": "AS089"
+  },
+  {
+    "idProfessor": "PR012",
+    "idSubject": "AS090"
+  },
+  {
+    "idProfessor": "PR019",
+    "idSubject": "AS091"
+  },
+  {
+    "idProfessor": "PR026",
+    "idSubject": "AS092"
+  },
+  {
+    "idProfessor": "PR033",
+    "idSubject": "AS093"
+  },
+  {
+    "idProfessor": "PR040",
+    "idSubject": "AS094"
+  },
+  {
+    "idProfessor": "PR047",
+    "idSubject": "AS095"
+  },
+  {
+    "idProfessor": "PR006",
+    "idSubject": "AS096"
+  },
+  {
+    "idProfessor": "PR013",
+    "idSubject": "AS097"
+  },
+  {
+    "idProfessor": "PR020",
+    "idSubject": "AS098"
+  },
+  {
+    "idProfessor": "PR027",
+    "idSubject": "AS099"
+  },
+  {
+    "idProfessor": "PR034",
+    "idSubject": "AS100"
+  },
+  {
+    "idProfessor": "PR048",
+    "idSubject": "AS005"
+  },
+  {
+    "idProfessor": "PR001",
+    "idSubject": "AS012"
+  },
+  {
+    "idProfessor": "PR030",
+    "idSubject": "AS023"
+  },
+  {
+    "idProfessor": "PR011",
+    "idSubject": "AS034"
+  },
+  {
+    "idProfessor": "PR040",
+    "idSubject": "AS045"
+  },
+  {
+    "idProfessor": "PR021",
+    "idSubject": "AS056"
+  },
+  {
+    "idProfessor": "PR002",
+    "idSubject": "AS067"
+  },
+  {
+    "idProfessor": "PR031",
+    "idSubject": "AS078"
+  },
+  {
+    "idProfessor": "PR012",
+    "idSubject": "AS089"
+  },
+  {
+    "idProfessor": "PR020",
+    "idSubject": "AS097"
+  }
+]

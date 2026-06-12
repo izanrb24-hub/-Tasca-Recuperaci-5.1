@@ -1,0 +1,675 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA>
+  <ROW>
+    <idProfessor>PR001</idProfessor>
+    <NIF>80011234A</NIF>
+    <name>John</name>
+    <surname1>Walker</surname1>
+    <surname2>Reed</surname2>
+    <email>john.walker.reed@university.edu</email>
+    <address>742 Evergreen Terrace</address>
+    <postalCode>90210</postalCode>
+    <municipality>Los Angeles</municipality>
+    <province>CA</province>
+    <category>University Full Professors</category>
+    <SupervisorId>NULL</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR002</idProfessor>
+    <NIF>80011235B</NIF>
+    <name>David</name>
+    <surname1>Henderson</surname1>
+    <surname2>Cole</surname2>
+    <email>david.henderson.cole@university.edu</email>
+    <address>1280 Westwood Blvd</address>
+    <postalCode>90024</postalCode>
+    <municipality>Los Angeles</municipality>
+    <province>CA</province>
+    <category>University Associate Professors</category>
+    <SupervisorId>PR001</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR003</idProfessor>
+    <NIF>80011236C</NIF>
+    <name>Rebecca</name>
+    <surname1>Mitchell</surname1>
+    <surname2>Howard</surname2>
+    <email>rebecca.mitchell.howard@university.edu</email>
+    <address>55 Lakeshore Drive</address>
+    <postalCode>60611</postalCode>
+    <municipality>Chicago</municipality>
+    <province>IL</province>
+    <category>Assistant Doctors</category>
+    <SupervisorId>PR001</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR004</idProfessor>
+    <NIF>80011237D</NIF>
+    <name>Anthony</name>
+    <surname1>Brooks</surname1>
+    <surname2>Morris</surname2>
+    <email>anthony.brooks.morris@university.edu</email>
+    <address>1500 N State St</address>
+    <postalCode>60610</postalCode>
+    <municipality>Chicago</municipality>
+    <province>IL</province>
+    <category>University Associate Professors</category>
+    <SupervisorId>PR002</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR005</idProfessor>
+    <NIF>80011238E</NIF>
+    <name>Steven</name>
+    <surname1>Baker</surname1>
+    <surname2>Lopez</surname2>
+    <email>steven.baker.lopez@university.edu</email>
+    <address>220 Beacon Street</address>
+    <postalCode>02116</postalCode>
+    <municipality>Boston</municipality>
+    <province>MA</province>
+    <category>University Full Professors</category>
+    <SupervisorId>PR002</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR006</idProfessor>
+    <NIF>80011239F</NIF>
+    <name>Emily</name>
+    <surname1>Clark</surname1>
+    <surname2>Turner</surname2>
+    <email>emily.clark.turner@university.edu</email>
+    <address>400 Cambridge St</address>
+    <postalCode>02141</postalCode>
+    <municipality>Cambridge</municipality>
+    <province>MA</province>
+    <category>Other Research Doctors</category>
+    <SupervisorId>PR005</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR007</idProfessor>
+    <NIF>80011240G</NIF>
+    <name>Sarah</name>
+    <surname1>Roberts</surname1>
+    <surname2>Collins</surname2>
+    <email>sarah.roberts.collins@university.edu</email>
+    <address>31 Ocean Avenue</address>
+    <postalCode>33139</postalCode>
+    <municipality>Miami</municipality>
+    <province>FL</province>
+    <category>Other Research Doctors</category>
+    <SupervisorId>PR005</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR008</idProfessor>
+    <NIF>80011241H</NIF>
+    <name>Christopher</name>
+    <surname1>Parker</surname1>
+    <surname2>Stewart</surname2>
+    <email>christopher.parker.stewart@university.edu</email>
+    <address>1101 Brickell Ave</address>
+    <postalCode>33131</postalCode>
+    <municipality>Miami</municipality>
+    <province>FL</province>
+    <category>University Full Professors</category>
+    <SupervisorId>PR004</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR009</idProfessor>
+    <NIF>80011242J</NIF>
+    <name>Daniel</name>
+    <surname1>Evans</surname1>
+    <surname2>Peterson</surname2>
+    <email>daniel.evans.peterson@university.edu</email>
+    <address>222 Broadway</address>
+    <postalCode>10038</postalCode>
+    <municipality>New York</municipality>
+    <province>NY</province>
+    <category>University Full Professors</category>
+    <SupervisorId>PR004</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR010</idProfessor>
+    <NIF>80011243K</NIF>
+    <name>Elizabeth</name>
+    <surname1>Campbell</surname1>
+    <surname2>Morgan</surname2>
+    <email>elizabeth.campbell.morgan@university.edu</email>
+    <address>130 E 59th St</address>
+    <postalCode>10022</postalCode>
+    <municipality>New York</municipality>
+    <province>NY</province>
+    <category>University Associate Professors</category>
+    <SupervisorId>PR009</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR011</idProfessor>
+    <NIF>80011244L</NIF>
+    <name>Patricia</name>
+    <surname1>Sullivan</surname1>
+    <surname2>Reyes</surname2>
+    <email>patricia.sullivan.reyes@university.edu</email>
+    <address>500 Market St</address>
+    <postalCode>94105</postalCode>
+    <municipality>San Francisco</municipality>
+    <province>CA</province>
+    <category>Assistant Doctors</category>
+    <SupervisorId>PR008</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR012</idProfessor>
+    <NIF>80011245M</NIF>
+    <name>Michael</name>
+    <surname1>Price</surname1>
+    <surname2>Long</surname2>
+    <email>michael.price.long@university.edu</email>
+    <address>700 Mission St</address>
+    <postalCode>94103</postalCode>
+    <municipality>San Francisco</municipality>
+    <province>CA</province>
+    <category>Adjunct</category>
+    <SupervisorId>PR008</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR013</idProfessor>
+    <NIF>80011246N</NIF>
+    <name>Teresa</name>
+    <surname1>Barnes</surname1>
+    <surname2>Phillips</surname2>
+    <email>teresa.barnes.phillips@university.edu</email>
+    <address>400 Peachtree St</address>
+    <postalCode>30308</postalCode>
+    <municipality>Atlanta</municipality>
+    <province>GA</province>
+    <category>Assistant Doctors</category>
+    <SupervisorId>PR006</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR014</idProfessor>
+    <NIF>80011247P</NIF>
+    <name>Anna</name>
+    <surname1>Foster</surname1>
+    <surname2>Bennett</surname2>
+    <email>anna.foster.bennett@university.edu</email>
+    <address>210 Peachtree Center Ave</address>
+    <postalCode>30303</postalCode>
+    <municipality>Atlanta</municipality>
+    <province>GA</province>
+    <category>Other Research Doctors</category>
+    <SupervisorId>PR006</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR015</idProfessor>
+    <NIF>80011248Q</NIF>
+    <name>Samuel</name>
+    <surname1>Edwards</surname1>
+    <surname2>Dixon</surname2>
+    <email>samuel.edwards.dixon@university.edu</email>
+    <address>600 S Lamar Blvd</address>
+    <postalCode>78704</postalCode>
+    <municipality>Austin</municipality>
+    <province>TX</province>
+    <category>University Associate Professors</category>
+    <SupervisorId>PR009</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR016</idProfessor>
+    <NIF>80011249R</NIF>
+    <name>Joshua</name>
+    <surname1>Hughes</surname1>
+    <surname2>Harrison</surname2>
+    <email>joshua.hughes.harrison@university.edu</email>
+    <address>2000 Guadalupe St</address>
+    <postalCode>78705</postalCode>
+    <municipality>Austin</municipality>
+    <province>TX</province>
+    <category>University Full Professors</category>
+    <SupervisorId>PR009</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR017</idProfessor>
+    <NIF>80011250S</NIF>
+    <name>Peter</name>
+    <surname1>Reed</surname1>
+    <surname2>Foster</surname2>
+    <email>peter.reed.foster@university.edu</email>
+    <address>50 Boylston St</address>
+    <postalCode>02116</postalCode>
+    <municipality>Boston</municipality>
+    <province>MA</province>
+    <category>Assistant Doctors</category>
+    <SupervisorId>PR005</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR018</idProfessor>
+    <NIF>80011251T</NIF>
+    <name>Laura</name>
+    <surname1>Wright</surname1>
+    <surname2>Carson</surname2>
+    <email>laura.wright.carson@university.edu</email>
+    <address>400 N Michigan Ave</address>
+    <postalCode>60611</postalCode>
+    <municipality>Chicago</municipality>
+    <province>IL</province>
+    <category>University Associate Professors</category>
+    <SupervisorId>PR010</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR019</idProfessor>
+    <NIF>80011252U</NIF>
+    <name>Frances</name>
+    <surname1>Smith</surname1>
+    <surname2>Hale</surname2>
+    <email>frances.smith.hale@university.edu</email>
+    <address>199 Water St</address>
+    <postalCode>10038</postalCode>
+    <municipality>New York</municipality>
+    <province>NY</province>
+    <category>Other Research Doctors</category>
+    <SupervisorId>PR010</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR020</idProfessor>
+    <NIF>80011253V</NIF>
+    <name>Katherine</name>
+    <surname1>Turner</surname1>
+    <surname2>Perkins</surname2>
+    <email>katherine.turner.perkins@university.edu</email>
+    <address>230 Park Ave</address>
+    <postalCode>10169</postalCode>
+    <municipality>New York</municipality>
+    <province>NY</province>
+    <category>Assistant Doctors</category>
+    <SupervisorId>PR010</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR021</idProfessor>
+    <NIF>80011254W</NIF>
+    <name>Alexander</name>
+    <surname1>Hayes</surname1>
+    <surname2>Dawson</surname2>
+    <email>alexander.hayes.dawson@university.edu</email>
+    <address>350 5th Ave</address>
+    <postalCode>10118</postalCode>
+    <municipality>New York</municipality>
+    <province>NY</province>
+    <category>University Full Professors</category>
+    <SupervisorId>PR009</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR022</idProfessor>
+    <NIF>80011255X</NIF>
+    <name>Dolores</name>
+    <surname1>Green</surname1>
+    <surname2>Russell</surname2>
+    <email>dolores.green.russell@university.edu</email>
+    <address>100 CambridgeSide Pl</address>
+    <postalCode>02141</postalCode>
+    <municipality>Cambridge</municipality>
+    <province>MA</province>
+    <category>University Associate Professors</category>
+    <SupervisorId>PR005</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR023</idProfessor>
+    <NIF>80011256Y</NIF>
+    <name>Antonio</name>
+    <surname1>Coleman</surname1>
+    <surname2>Wheeler</surname2>
+    <email>antonio.coleman.wheeler@university.edu</email>
+    <address>1000 Biscayne Blvd</address>
+    <postalCode>33132</postalCode>
+    <municipality>Miami</municipality>
+    <province>FL</province>
+    <category>University Full Professors</category>
+    <SupervisorId>PR008</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR024</idProfessor>
+    <NIF>80011257Z</NIF>
+    <name>Joseph</name>
+    <surname1>Rivera</surname1>
+    <surname2>Sanders</surname2>
+    <email>joseph.rivera.sanders@university.edu</email>
+    <address>25 Hanover St</address>
+    <postalCode>02109</postalCode>
+    <municipality>Boston</municipality>
+    <province>MA</province>
+    <category>University Associate Professors</category>
+    <SupervisorId>PR010</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR025</idProfessor>
+    <NIF>80011258A</NIF>
+    <name>Carmen</name>
+    <surname1>Patterson</surname1>
+    <surname2>Hunt</surname2>
+    <email>carmen.patterson.hunt@university.edu</email>
+    <address>88 Kearny St</address>
+    <postalCode>94108</postalCode>
+    <municipality>San Francisco</municipality>
+    <province>CA</province>
+    <category>Other Research Doctors</category>
+    <SupervisorId>NULL</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR026</idProfessor>
+    <NIF>80011259B</NIF>
+    <name>Mary</name>
+    <surname1>Simmons</surname1>
+    <surname2>Ford</surname2>
+    <email>mary.simmons.ford@university.edu</email>
+    <address>405 Howard St</address>
+    <postalCode>94105</postalCode>
+    <municipality>San Francisco</municipality>
+    <province>CA</province>
+    <category>Assistant Doctors</category>
+    <SupervisorId>PR025</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR027</idProfessor>
+    <NIF>80011260C</NIF>
+    <name>Manuel</name>
+    <surname1>Stevens</surname1>
+    <surname2>Grant</surname2>
+    <email>manuel.stevens.grant@university.edu</email>
+    <address>901 Pennsylvania Ave</address>
+    <postalCode>20004</postalCode>
+    <municipality>Washington</municipality>
+    <province>DC</province>
+    <category>University Associate Professors</category>
+    <SupervisorId>PR022</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR028</idProfessor>
+    <NIF>80011261D</NIF>
+    <name>Francis</name>
+    <surname1>Bishop</surname1>
+    <surname2>Cole</surname2>
+    <email>francis.bishop.cole@university.edu</email>
+    <address>1600 Pennsylvania Ave</address>
+    <postalCode>20006</postalCode>
+    <municipality>Washington</municipality>
+    <province>DC</province>
+    <category>Adjunct</category>
+    <SupervisorId>PR027</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR029</idProfessor>
+    <NIF>80011262E</NIF>
+    <name>Catherine</name>
+    <surname1>Warren</surname1>
+    <surname2>Douglas</surname2>
+    <email>catherine.warren.douglas@university.edu</email>
+    <address>1221 S Congress Ave</address>
+    <postalCode>78704</postalCode>
+    <municipality>Austin</municipality>
+    <province>TX</province>
+    <category>University Associate Professors</category>
+    <SupervisorId>PR016</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR030</idProfessor>
+    <NIF>80011263F</NIF>
+    <name>John</name>
+    <surname1>Perkins</surname1>
+    <surname2>Knight</surname2>
+    <email>john.perkins.knight@university.edu</email>
+    <address>2006 Guadalupe St</address>
+    <postalCode>78705</postalCode>
+    <municipality>Austin</municipality>
+    <province>TX</province>
+    <category>Adjunct</category>
+    <SupervisorId>PR015</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR031</idProfessor>
+    <NIF>80011264G</NIF>
+    <name>David</name>
+    <surname1>Gill</surname1>
+    <surname2>Lambert</surname2>
+    <email>david.gill.lambert@university.edu</email>
+    <address>1010 W Addison St</address>
+    <postalCode>60613</postalCode>
+    <municipality>Chicago</municipality>
+    <province>IL</province>
+    <category>Other Research Doctors</category>
+    <SupervisorId>PR018</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR032</idProfessor>
+    <NIF>80011265H</NIF>
+    <name>Josephine</name>
+    <surname1>Mason</surname1>
+    <surname2>Briggs</surname2>
+    <email>josephine.mason.briggs@university.edu</email>
+    <address>2100 P St NW</address>
+    <postalCode>20037</postalCode>
+    <municipality>Washington</municipality>
+    <province>DC</province>
+    <category>Other Research Doctors</category>
+    <SupervisorId>PR018</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR033</idProfessor>
+    <NIF>80011266J</NIF>
+    <name>Andrew</name>
+    <surname1>Patterson</surname1>
+    <surname2>Harrington</surname2>
+    <email>andrew.patterson.harrington@university.edu</email>
+    <address>901 Cherry Ave</address>
+    <postalCode>94086</postalCode>
+    <municipality>Sunnyvale</municipality>
+    <province>CA</province>
+    <category>Assistant Doctors</category>
+    <SupervisorId>PR022</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR034</idProfessor>
+    <NIF>80011267K</NIF>
+    <name>Luis</name>
+    <surname1>Young</surname1>
+    <surname2>Shaw</surname2>
+    <email>luis.young.shaw@university.edu</email>
+    <address>1 Apple Park Way</address>
+    <postalCode>95014</postalCode>
+    <municipality>Cupertino</municipality>
+    <province>CA</province>
+    <category>Assistant Doctors</category>
+    <SupervisorId>PR022</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR035</idProfessor>
+    <NIF>80011268L</NIF>
+    <name>Javier</name>
+    <surname1>Wolfe</surname1>
+    <surname2>Meyers</surname2>
+    <email>javier.wolfe.meyers@university.edu</email>
+    <address>500 108th Ave NE</address>
+    <postalCode>98004</postalCode>
+    <municipality>Bellevue</municipality>
+    <province>WA</province>
+    <category>University Associate Professors</category>
+    <SupervisorId>PR033</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR036</idProfessor>
+    <NIF>80011269M</NIF>
+    <name>Isabella</name>
+    <surname1>Chavez</surname1>
+    <surname2>Rowe</surname2>
+    <email>isabella.chavez.rowe@university.edu</email>
+    <address>701 Pike St</address>
+    <postalCode>98101</postalCode>
+    <municipality>Seattle</municipality>
+    <province>WA</province>
+    <category>University Full Professors</category>
+    <SupervisorId>PR033</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR037</idProfessor>
+    <NIF>80011270N</NIF>
+    <name>Jason</name>
+    <surname1>Cruz</surname1>
+    <surname2>Brewer</surname2>
+    <email>jason.cruz.brewer@university.edu</email>
+    <address>520 Pike Tower</address>
+    <postalCode>98101</postalCode>
+    <municipality>Seattle</municipality>
+    <province>WA</province>
+    <category>Assistant Doctors</category>
+    <SupervisorId>PR036</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR038</idProfessor>
+    <NIF>80011271P</NIF>
+    <name>Jonathan</name>
+    <surname1>Adler</surname1>
+    <surname2>Floyd</surname2>
+    <email>jonathan.adler.floyd@university.edu</email>
+    <address>350 3rd Ave S</address>
+    <postalCode>98104</postalCode>
+    <municipality>Seattle</municipality>
+    <province>WA</province>
+    <category>University Full Professors</category>
+    <SupervisorId>PR036</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR039</idProfessor>
+    <NIF>80011272Q</NIF>
+    <name>Amanda</name>
+    <surname1>Gill</surname1>
+    <surname2>Walsh</surname2>
+    <email>amanda.gill.walsh@university.edu</email>
+    <address>301 Pine St</address>
+    <postalCode>98101</postalCode>
+    <municipality>Seattle</municipality>
+    <province>WA</province>
+    <category>University Associate Professors</category>
+    <SupervisorId>PR036</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR040</idProfessor>
+    <NIF>80011273R</NIF>
+    <name>Carlos</name>
+    <surname1>Henderson</surname1>
+    <surname2>Nash</surname2>
+    <email>carlos.henderson.nash@university.edu</email>
+    <address>100 Larkin St</address>
+    <postalCode>94102</postalCode>
+    <municipality>San Francisco</municipality>
+    <province>CA</province>
+    <category>Emeritus</category>
+    <SupervisorId>NULL</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR041</idProfessor>
+    <NIF>80011274S</NIF>
+    <name>Derek</name>
+    <surname1>Wallace</surname1>
+    <surname2>Gordon</surname2>
+    <email>derek.wallace.gordon@university.edu</email>
+    <address>50 Charles St</address>
+    <postalCode>02114</postalCode>
+    <municipality>Boston</municipality>
+    <province>MA</province>
+    <category>Assistant Doctors</category>
+    <SupervisorId>PR040</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR042</idProfessor>
+    <NIF>80011275T</NIF>
+    <name>Maria</name>
+    <surname1>Carter</surname1>
+    <surname2>Pope</surname2>
+    <email>maria.carter.pope@university.edu</email>
+    <address>100 Tremont St</address>
+    <postalCode>02108</postalCode>
+    <municipality>Boston</municipality>
+    <province>MA</province>
+    <category>Other Research Doctors</category>
+    <SupervisorId>PR040</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR043</idProfessor>
+    <NIF>80011276U</NIF>
+    <name>Patricia</name>
+    <surname1>Nelson</surname1>
+    <surname2>Cross</surname2>
+    <email>patricia.nelson.cross@university.edu</email>
+    <address>400 NW 23rd St</address>
+    <postalCode>73103</postalCode>
+    <municipality>Oklahoma City</municipality>
+    <province>OK</province>
+    <category>Adjunct</category>
+    <SupervisorId>PR025</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR044</idProfessor>
+    <NIF>80011277V</NIF>
+    <name>Miguel</name>
+    <surname1>Silva</surname1>
+    <surname2>Rose</surname2>
+    <email>miguel.silva.rose@university.edu</email>
+    <address>3940 Laurel Canyon Blvd</address>
+    <postalCode>91604</postalCode>
+    <municipality>Los Angeles</municipality>
+    <province>CA</province>
+    <category>Adjunct</category>
+    <SupervisorId>PR001</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR045</idProfessor>
+    <NIF>80011278W</NIF>
+    <name>Teresa</name>
+    <surname1>Valentine</surname1>
+    <surname2>Rogers</surname2>
+    <email>teresa.valentine.rogers@university.edu</email>
+    <address>2701 W Savannah Hwy</address>
+    <postalCode>29414</postalCode>
+    <municipality>Charleston</municipality>
+    <province>SC</province>
+    <category>University Associate Professors</category>
+    <SupervisorId>PR027</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR046</idProfessor>
+    <NIF>80011279X</NIF>
+    <name>Anna</name>
+    <surname1>Padgett</surname1>
+    <surname2>Ballard</surname2>
+    <email>anna.padgett.ballard@university.edu</email>
+    <address>129 Meeting St</address>
+    <postalCode>29401</postalCode>
+    <municipality>Charleston</municipality>
+    <province>SC</province>
+    <category>University Associate Professors</category>
+    <SupervisorId>PR027</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR047</idProfessor>
+    <NIF>80011280Y</NIF>
+    <name>Rafael</name>
+    <surname1>Figueroa</surname1>
+    <surname2>Norris</surname2>
+    <email>rafael.figueroa.norris@university.edu</email>
+    <address>500 King St</address>
+    <postalCode>29403</postalCode>
+    <municipality>Charleston</municipality>
+    <province>SC</province>
+    <category>Other Research Doctors</category>
+    <SupervisorId>PR040</SupervisorId>
+  </ROW>
+  <ROW>
+    <idProfessor>PR048</idProfessor>
+    <NIF>80011281Z</NIF>
+    <name>Joseph</name>
+    <surname1>Nevins</surname1>
+    <surname2>Vargas</surname2>
+    <email>joseph.nevins.vargas@university.edu</email>
+    <address>1600 Holloway Ave</address>
+    <postalCode>94132</postalCode>
+    <municipality>San Francisco</municipality>
+    <province>CA</province>
+    <category>University Full Professors</category>
+    <SupervisorId>PR040</SupervisorId>
+  </ROW>
+</DATA>

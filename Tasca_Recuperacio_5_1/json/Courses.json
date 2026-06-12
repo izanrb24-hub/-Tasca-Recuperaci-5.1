@@ -1,0 +1,32 @@
+[
+  {
+    "idCourse": "1",
+    "descriptiveName": "First",
+    "nSubjects": "10"
+  },
+  {
+    "idCourse": "2",
+    "descriptiveName": "Second",
+    "nSubjects": "10"
+  },
+  {
+    "idCourse": "3",
+    "descriptiveName": "Third",
+    "nSubjects": "10"
+  },
+  {
+    "idCourse": "4",
+    "descriptiveName": "Fourth",
+    "nSubjects": "53"
+  },
+  {
+    "idCourse": "5",
+    "descriptiveName": "Master",
+    "nSubjects": "11"
+  },
+  {
+    "idCourse": "6",
+    "descriptiveName": "Doctorate",
+    "nSubjects": "6"
+  }
+]

@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0"><xsl:output method="xml" indent="yes"/><xsl:template match="/"><enrollments><xsl:for-each select="DATA/ROW"><enrollment><xsl:attribute name="idStudent"><xsl:value-of select="idStudent"/></xsl:attribute><xsl:attribute name="idSubject"><xsl:value-of select="idSubject"/></xsl:attribute><grade><xsl:value-of select="grade"/></grade></enrollment></xsl:for-each></enrollments></xsl:template></xsl:stylesheet>

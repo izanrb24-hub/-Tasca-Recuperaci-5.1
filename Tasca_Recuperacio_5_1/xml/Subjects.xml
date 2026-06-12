@@ -1,0 +1,903 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA>
+  <ROW>
+    <idSubject>AS001</idSubject>
+    <course>1</course>
+    <name>Linear algebra</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR001</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS002</idSubject>
+    <course>1</course>
+    <name>Exploratory data analysis</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR002</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS003</idSubject>
+    <course>1</course>
+    <name>Mathematical analysis</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR003</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS004</idSubject>
+    <course>1</course>
+    <name>Fundamentals of computers and operating systems</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR004</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS005</idSubject>
+    <course>1</course>
+    <name>Fundamentals of business organization</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR005</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS006</idSubject>
+    <course>1</course>
+    <name>Fundamentals of programming</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR004</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS007</idSubject>
+    <course>1</course>
+    <name>Discrete mathematics</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR003</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS008</idSubject>
+    <course>1</course>
+    <name>Statistical models for decision making I</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR008</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS009</idSubject>
+    <course>1</course>
+    <name>Programming</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR004</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS010</idSubject>
+    <course>1</course>
+    <name>Project I. Data understanding</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR002</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS011</idSubject>
+    <course>2</course>
+    <name>Data acquisition and transmission</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR004</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS012</idSubject>
+    <course>2</course>
+    <name>Databases</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR002</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS013</idSubject>
+    <course>2</course>
+    <name>Economic and social behavior</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR006</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS014</idSubject>
+    <course>2</course>
+    <name>Data structures</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR002</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS015</idSubject>
+    <course>2</course>
+    <name>Data management</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR002</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS016</idSubject>
+    <course>2</course>
+    <name>Discrete modeling and information theory</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR007</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS017</idSubject>
+    <course>2</course>
+    <name>Descriptive and predictive models I</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR008</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS018</idSubject>
+    <course>2</course>
+    <name>Statistical models for decision making II</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR008</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS019</idSubject>
+    <course>2</course>
+    <name>Project II. Data integration and preparation</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR009</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS020</idSubject>
+    <course>2</course>
+    <name>Data security</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR004</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS021</idSubject>
+    <course>3</course>
+    <name>Algorithmics</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR001</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS022</idSubject>
+    <course>3</course>
+    <name>Digital economy</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR006</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS023</idSubject>
+    <course>3</course>
+    <name>Evaluation</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR007</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS024</idSubject>
+    <course>3</course>
+    <name>Infrastructure for data processing</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR009</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS025</idSubject>
+    <course>3</course>
+    <name>Natural language and information retrieval</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR009</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS026</idSubject>
+    <course>3</course>
+    <name>Continuous modeling and simulation</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR010</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS027</idSubject>
+    <course>3</course>
+    <name>Descriptive and predictive models II</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR008</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS028</idSubject>
+    <course>3</course>
+    <name>Project III. Data analysis</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR010</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS029</idSubject>
+    <course>3</course>
+    <name>Knowledge representation and reasoning</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR011</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS030</idSubject>
+    <course>3</course>
+    <name>Visualization</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR010</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS031</idSubject>
+    <course>4</course>
+    <name>Project management</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>mandatory</type>
+    <coordinator>PR005</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS032</idSubject>
+    <course>4</course>
+    <name>Professional framework</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>mandatory</type>
+    <coordinator>PR006</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS033</idSubject>
+    <course>4</course>
+    <name>Optimization</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR015</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS034</idSubject>
+    <course>4</course>
+    <name>Scalable techniques in machine learning</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR024</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS035</idSubject>
+    <course>4</course>
+    <name>Final degree project</name>
+    <semester>2</semester>
+    <credits>12</credits>
+    <type>mandatory</type>
+    <coordinator>PR036</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS036</idSubject>
+    <course>4</course>
+    <name>Academic and professional German A1</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR020</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS037</idSubject>
+    <course>4</course>
+    <name>Academic and professional German A2</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR020</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS038</idSubject>
+    <course>4</course>
+    <name>Academic and professional German B1</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR020</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS039</idSubject>
+    <course>4</course>
+    <name>Academic and professional German B2</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR020</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS040</idSubject>
+    <course>4</course>
+    <name>Data analysis in industrial environments</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR002</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS041</idSubject>
+    <course>4</course>
+    <name>Image and video analysis</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR021</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS042</idSubject>
+    <course>4</course>
+    <name>Market analysis and financial applications</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR005</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS043</idSubject>
+    <course>4</course>
+    <name>Social network analysis</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR002</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS044</idSubject>
+    <course>4</course>
+    <name>Data analytics in education</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR002</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS045</idSubject>
+    <course>4</course>
+    <name>Data analytics in security</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR002</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS046</idSubject>
+    <course>4</course>
+    <name>Advanced and distributed databases</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR016</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS047</idSubject>
+    <course>4</course>
+    <name>Biomedical data science</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR026</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS048</idSubject>
+    <course>4</course>
+    <name>Business Analytics</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR005</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS049</idSubject>
+    <course>4</course>
+    <name>Cybermetrics</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR004</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS050</idSubject>
+    <course>4</course>
+    <name>Data structures and scalable algorithms</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR002</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS051</idSubject>
+    <course>4</course>
+    <name>Scientific and technical French - B1</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR027</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS052</idSubject>
+    <course>4</course>
+    <name>Academic and professional French A1</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR027</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS053</idSubject>
+    <course>4</course>
+    <name>Academic and professional French A2</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR027</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS054</idSubject>
+    <course>4</course>
+    <name>Academic and professional French B1</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR027</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS055</idSubject>
+    <course>4</course>
+    <name>Academic and professional French B2</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR027</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS056</idSubject>
+    <course>4</course>
+    <name>Clinical management and health services</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR011</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS057</idSubject>
+    <course>4</course>
+    <name>Management of scientific data in health</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR015</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS058</idSubject>
+    <course>4</course>
+    <name>Data management in logistics and supply chains</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR002</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS059</idSubject>
+    <course>4</course>
+    <name>English B2</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR030</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS060</idSubject>
+    <course>4</course>
+    <name>Academic exchange I</name>
+    <semester>1</semester>
+    <credits>3</credits>
+    <type>elective</type>
+    <coordinator>PR031</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS061</idSubject>
+    <course>4</course>
+    <name>Academic exchange II</name>
+    <semester>1</semester>
+    <credits>3</credits>
+    <type>elective</type>
+    <coordinator>PR031</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS062</idSubject>
+    <course>4</course>
+    <name>Academic exchange III</name>
+    <semester>2</semester>
+    <credits>3</credits>
+    <type>elective</type>
+    <coordinator>PR031</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS063</idSubject>
+    <course>4</course>
+    <name>Academic exchange IV</name>
+    <semester>2</semester>
+    <credits>3</credits>
+    <type>elective</type>
+    <coordinator>PR031</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS064</idSubject>
+    <course>4</course>
+    <name>Academic exchange V</name>
+    <semester>2</semester>
+    <credits>3</credits>
+    <type>elective</type>
+    <coordinator>PR031</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS065</idSubject>
+    <course>4</course>
+    <name>Academic exchange VI</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR031</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS066</idSubject>
+    <course>4</course>
+    <name>Academic exchange VII</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR031</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS067</idSubject>
+    <course>4</course>
+    <name>Academic exchange VIII</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR031</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS068</idSubject>
+    <course>4</course>
+    <name>Academic exchange IX</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR031</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS069</idSubject>
+    <course>4</course>
+    <name>Academic exchange X</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>elective</type>
+    <coordinator>PR031</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS070</idSubject>
+    <course>4</course>
+    <name>Academic exchange XI</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>elective</type>
+    <coordinator>PR031</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS071</idSubject>
+    <course>4</course>
+    <name>Academic and professional Italian A1</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR029</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS072</idSubject>
+    <course>4</course>
+    <name>Marketing</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR005</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS073</idSubject>
+    <course>4</course>
+    <name>Programming models for data computing</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR004</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS074</idSubject>
+    <course>4</course>
+    <name>Processing and analysis of biosequences</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR025</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS075</idSubject>
+    <course>4</course>
+    <name>Programming for the Internet of Things (IoT)</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR004</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS076</idSubject>
+    <course>4</course>
+    <name>Business information systems</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR005</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS077</idSubject>
+    <course>4</course>
+    <name>Intelligent transportation systems</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR006</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS078</idSubject>
+    <course>4</course>
+    <name>Forecasting techniques</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR006</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS079</idSubject>
+    <course>4</course>
+    <name>Geospatial data processing</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR002</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS080</idSubject>
+    <course>4</course>
+    <name>Information processing in IoT</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR033</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS081</idSubject>
+    <course>4</course>
+    <name>Interactive visualization</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR015</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS082</idSubject>
+    <course>4</course>
+    <name>English C1</name>
+    <semester>1</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR034</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS083</idSubject>
+    <course>4</course>
+    <name>English C2</name>
+    <semester>2</semester>
+    <credits>5</credits>
+    <type>elective</type>
+    <coordinator>PR034</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS084</idSubject>
+    <course>5</course>
+    <name>Fundamentals of data processing for data science</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR002</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS085</idSubject>
+    <course>5</course>
+    <name>Statistical models and learning</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR008</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS086</idSubject>
+    <course>5</course>
+    <name>Applied machine learning</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR036</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS087</idSubject>
+    <course>5</course>
+    <name>Text mining and natural language processing (NLP)</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR036</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS088</idSubject>
+    <course>5</course>
+    <name>Business intelligence and visualization</name>
+    <semester>1</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR036</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS089</idSubject>
+    <course>5</course>
+    <name>Big data infrastructure</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR036</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS090</idSubject>
+    <course>5</course>
+    <name>Data storage and integration</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR022</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS091</idSubject>
+    <course>5</course>
+    <name>Value and context of big data analytics</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR022</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS092</idSubject>
+    <course>5</course>
+    <name>Analytical applications. Case studies</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR022</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS093</idSubject>
+    <course>5</course>
+    <name>Master final project</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>mandatory</type>
+    <coordinator>PR010</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS094</idSubject>
+    <course>5</course>
+    <name>Course on agile methodologies</name>
+    <semester>2</semester>
+    <credits>6</credits>
+    <type>elective</type>
+    <coordinator>PR010</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS095</idSubject>
+    <course>6</course>
+    <name>Techniques and methodology of data mining (SEMMA)</name>
+    <semester>1</semester>
+    <credits>0</credits>
+    <type>elective</type>
+    <coordinator>PR002</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS096</idSubject>
+    <course>6</course>
+    <name>Management and exploitation of data warehouses</name>
+    <semester>1</semester>
+    <credits>0</credits>
+    <type>elective</type>
+    <coordinator>PR002</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS097</idSubject>
+    <course>6</course>
+    <name>Neural networks and genetic algorithms</name>
+    <semester>1</semester>
+    <credits>0</credits>
+    <type>elective</type>
+    <coordinator>PR037</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS098</idSubject>
+    <course>6</course>
+    <name>Customer relationship management (CRM)</name>
+    <semester>2</semester>
+    <credits>0</credits>
+    <type>elective</type>
+    <coordinator>PR005</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS099</idSubject>
+    <course>6</course>
+    <name>Business intelligence and balanced scorecard</name>
+    <semester>2</semester>
+    <credits>0</credits>
+    <type>elective</type>
+    <coordinator>PR005</coordinator>
+  </ROW>
+  <ROW>
+    <idSubject>AS100</idSubject>
+    <course>6</course>
+    <name>Decision models in marketing</name>
+    <semester>2</semester>
+    <credits>0</credits>
+    <type>elective</type>
+    <coordinator>PR005</coordinator>
+  </ROW>
+</DATA>

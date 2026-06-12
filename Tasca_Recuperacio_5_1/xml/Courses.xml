@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA>
+  <ROW>
+    <idCourse>1</idCourse>
+    <descriptiveName>First</descriptiveName>
+    <nSubjects>10</nSubjects>
+  </ROW>
+  <ROW>
+    <idCourse>2</idCourse>
+    <descriptiveName>Second</descriptiveName>
+    <nSubjects>10</nSubjects>
+  </ROW>
+  <ROW>
+    <idCourse>3</idCourse>
+    <descriptiveName>Third</descriptiveName>
+    <nSubjects>10</nSubjects>
+  </ROW>
+  <ROW>
+    <idCourse>4</idCourse>
+    <descriptiveName>Fourth</descriptiveName>
+    <nSubjects>53</nSubjects>
+  </ROW>
+  <ROW>
+    <idCourse>5</idCourse>
+    <descriptiveName>Master</descriptiveName>
+    <nSubjects>11</nSubjects>
+  </ROW>
+  <ROW>
+    <idCourse>6</idCourse>
+    <descriptiveName>Doctorate</descriptiveName>
+    <nSubjects>6</nSubjects>
+  </ROW>
+</DATA>

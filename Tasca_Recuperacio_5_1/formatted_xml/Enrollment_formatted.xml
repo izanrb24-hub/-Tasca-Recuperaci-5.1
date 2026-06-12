@@ -1,0 +1,5190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<enrollments>
+  <enrollment idStudent="AL003" idSubject="AS001">
+    <grade>6.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL003" idSubject="AS002">
+    <grade>9.71</grade>
+  </enrollment>
+  <enrollment idStudent="AL003" idSubject="AS003">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL003" idSubject="AS004">
+    <grade>8.89</grade>
+  </enrollment>
+  <enrollment idStudent="AL003" idSubject="AS005">
+    <grade>8.49</grade>
+  </enrollment>
+  <enrollment idStudent="AL003" idSubject="AS006">
+    <grade>8.74</grade>
+  </enrollment>
+  <enrollment idStudent="AL003" idSubject="AS007">
+    <grade>5.69</grade>
+  </enrollment>
+  <enrollment idStudent="AL003" idSubject="AS008">
+    <grade>6.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL003" idSubject="AS009">
+    <grade>2.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL003" idSubject="AS010">
+    <grade>9.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL017" idSubject="AS001">
+    <grade>2.97</grade>
+  </enrollment>
+  <enrollment idStudent="AL017" idSubject="AS002">
+    <grade>4.28</grade>
+  </enrollment>
+  <enrollment idStudent="AL017" idSubject="AS003">
+    <grade>7.69</grade>
+  </enrollment>
+  <enrollment idStudent="AL017" idSubject="AS004">
+    <grade>7.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL017" idSubject="AS005">
+    <grade>5.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL017" idSubject="AS006">
+    <grade>6.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL017" idSubject="AS007">
+    <grade>1.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL017" idSubject="AS008">
+    <grade>2.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL017" idSubject="AS009">
+    <grade>5.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL017" idSubject="AS010">
+    <grade>3.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL019" idSubject="AS001">
+    <grade>2.93</grade>
+  </enrollment>
+  <enrollment idStudent="AL019" idSubject="AS002">
+    <grade>9.49</grade>
+  </enrollment>
+  <enrollment idStudent="AL019" idSubject="AS003">
+    <grade>8.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL019" idSubject="AS004">
+    <grade>5.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL019" idSubject="AS005">
+    <grade>4.97</grade>
+  </enrollment>
+  <enrollment idStudent="AL019" idSubject="AS006">
+    <grade>9.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL019" idSubject="AS007">
+    <grade>1.14</grade>
+  </enrollment>
+  <enrollment idStudent="AL019" idSubject="AS008">
+    <grade>1.12</grade>
+  </enrollment>
+  <enrollment idStudent="AL019" idSubject="AS009">
+    <grade>4.73</grade>
+  </enrollment>
+  <enrollment idStudent="AL019" idSubject="AS010">
+    <grade>1.48</grade>
+  </enrollment>
+  <enrollment idStudent="AL045" idSubject="AS001">
+    <grade>5.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL045" idSubject="AS002">
+    <grade>2.24</grade>
+  </enrollment>
+  <enrollment idStudent="AL045" idSubject="AS003">
+    <grade>7.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL045" idSubject="AS004">
+    <grade>3.76</grade>
+  </enrollment>
+  <enrollment idStudent="AL045" idSubject="AS005">
+    <grade>6.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL045" idSubject="AS006">
+    <grade>8.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL045" idSubject="AS007">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL045" idSubject="AS008">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL045" idSubject="AS009">
+    <grade>1.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL045" idSubject="AS010">
+    <grade>7.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL052" idSubject="AS001">
+    <grade>3.56</grade>
+  </enrollment>
+  <enrollment idStudent="AL052" idSubject="AS002">
+    <grade>7.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL052" idSubject="AS003">
+    <grade>3.83</grade>
+  </enrollment>
+  <enrollment idStudent="AL052" idSubject="AS004">
+    <grade>2.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL052" idSubject="AS005">
+    <grade>7.68</grade>
+  </enrollment>
+  <enrollment idStudent="AL052" idSubject="AS006">
+    <grade>1.01</grade>
+  </enrollment>
+  <enrollment idStudent="AL052" idSubject="AS007">
+    <grade>3.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL052" idSubject="AS008">
+    <grade>6.26</grade>
+  </enrollment>
+  <enrollment idStudent="AL052" idSubject="AS009">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL052" idSubject="AS010">
+    <grade>7.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL058" idSubject="AS001">
+    <grade>8.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL058" idSubject="AS002">
+    <grade>1.66</grade>
+  </enrollment>
+  <enrollment idStudent="AL058" idSubject="AS003">
+    <grade>7.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL058" idSubject="AS004">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL058" idSubject="AS005">
+    <grade>8.71</grade>
+  </enrollment>
+  <enrollment idStudent="AL058" idSubject="AS006">
+    <grade>5.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL058" idSubject="AS007">
+    <grade>1.46</grade>
+  </enrollment>
+  <enrollment idStudent="AL058" idSubject="AS008">
+    <grade>7.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL058" idSubject="AS009">
+    <grade>3.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL058" idSubject="AS010">
+    <grade>5.83</grade>
+  </enrollment>
+  <enrollment idStudent="AL069" idSubject="AS001">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL069" idSubject="AS002">
+    <grade>6.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL069" idSubject="AS003">
+    <grade>9.83</grade>
+  </enrollment>
+  <enrollment idStudent="AL069" idSubject="AS004">
+    <grade>9.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL069" idSubject="AS005">
+    <grade>8.93</grade>
+  </enrollment>
+  <enrollment idStudent="AL069" idSubject="AS006">
+    <grade>1.59</grade>
+  </enrollment>
+  <enrollment idStudent="AL069" idSubject="AS007">
+    <grade>7.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL069" idSubject="AS008">
+    <grade>6.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL069" idSubject="AS009">
+    <grade>2.58</grade>
+  </enrollment>
+  <enrollment idStudent="AL069" idSubject="AS010">
+    <grade>2.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL076" idSubject="AS001">
+    <grade>7.56</grade>
+  </enrollment>
+  <enrollment idStudent="AL076" idSubject="AS002">
+    <grade>7.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL076" idSubject="AS003">
+    <grade>8.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL076" idSubject="AS004">
+    <grade>8.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL076" idSubject="AS005">
+    <grade>6.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL076" idSubject="AS006">
+    <grade>5.01</grade>
+  </enrollment>
+  <enrollment idStudent="AL076" idSubject="AS007">
+    <grade>9.19</grade>
+  </enrollment>
+  <enrollment idStudent="AL076" idSubject="AS008">
+    <grade>3.53</grade>
+  </enrollment>
+  <enrollment idStudent="AL076" idSubject="AS009">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL076" idSubject="AS010">
+    <grade>8.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL081" idSubject="AS001">
+    <grade>7.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL081" idSubject="AS002">
+    <grade>3.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL081" idSubject="AS003">
+    <grade>9.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL081" idSubject="AS004">
+    <grade>5.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL081" idSubject="AS005">
+    <grade>1.46</grade>
+  </enrollment>
+  <enrollment idStudent="AL081" idSubject="AS006">
+    <grade>4.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL081" idSubject="AS007">
+    <grade>9.87</grade>
+  </enrollment>
+  <enrollment idStudent="AL081" idSubject="AS008">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL081" idSubject="AS009">
+    <grade>6.24</grade>
+  </enrollment>
+  <enrollment idStudent="AL081" idSubject="AS010">
+    <grade>8.89</grade>
+  </enrollment>
+  <enrollment idStudent="AL090" idSubject="AS001">
+    <grade>8.12</grade>
+  </enrollment>
+  <enrollment idStudent="AL090" idSubject="AS002">
+    <grade>6.86</grade>
+  </enrollment>
+  <enrollment idStudent="AL090" idSubject="AS003">
+    <grade>1.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL090" idSubject="AS004">
+    <grade>4.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL090" idSubject="AS005">
+    <grade>1.44</grade>
+  </enrollment>
+  <enrollment idStudent="AL090" idSubject="AS006">
+    <grade>1.49</grade>
+  </enrollment>
+  <enrollment idStudent="AL090" idSubject="AS007">
+    <grade>6.58</grade>
+  </enrollment>
+  <enrollment idStudent="AL090" idSubject="AS008">
+    <grade>3.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL090" idSubject="AS009">
+    <grade>7.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL090" idSubject="AS010">
+    <grade>2.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL092" idSubject="AS001">
+    <grade>7.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL092" idSubject="AS002">
+    <grade>2.12</grade>
+  </enrollment>
+  <enrollment idStudent="AL092" idSubject="AS003">
+    <grade>6.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL092" idSubject="AS004">
+    <grade>9.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL092" idSubject="AS005">
+    <grade>3.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL092" idSubject="AS006">
+    <grade>4.83</grade>
+  </enrollment>
+  <enrollment idStudent="AL092" idSubject="AS007">
+    <grade>1.46</grade>
+  </enrollment>
+  <enrollment idStudent="AL092" idSubject="AS008">
+    <grade>6.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL092" idSubject="AS009">
+    <grade>6.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL092" idSubject="AS010">
+    <grade>2.29</grade>
+  </enrollment>
+  <enrollment idStudent="AL103" idSubject="AS001">
+    <grade>7.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL103" idSubject="AS002">
+    <grade>5.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL103" idSubject="AS003">
+    <grade>7.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL103" idSubject="AS004">
+    <grade>7.62</grade>
+  </enrollment>
+  <enrollment idStudent="AL103" idSubject="AS005">
+    <grade>3.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL103" idSubject="AS006">
+    <grade>7.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL103" idSubject="AS007">
+    <grade>3.72</grade>
+  </enrollment>
+  <enrollment idStudent="AL103" idSubject="AS008">
+    <grade>2.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL103" idSubject="AS009">
+    <grade>6.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL103" idSubject="AS010">
+    <grade>8.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL104" idSubject="AS001">
+    <grade>7.28</grade>
+  </enrollment>
+  <enrollment idStudent="AL104" idSubject="AS002">
+    <grade>1.76</grade>
+  </enrollment>
+  <enrollment idStudent="AL104" idSubject="AS003">
+    <grade>8.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL104" idSubject="AS004">
+    <grade>6.74</grade>
+  </enrollment>
+  <enrollment idStudent="AL104" idSubject="AS005">
+    <grade>6.76</grade>
+  </enrollment>
+  <enrollment idStudent="AL104" idSubject="AS006">
+    <grade>4.18</grade>
+  </enrollment>
+  <enrollment idStudent="AL104" idSubject="AS007">
+    <grade>1.46</grade>
+  </enrollment>
+  <enrollment idStudent="AL104" idSubject="AS008">
+    <grade>4.13</grade>
+  </enrollment>
+  <enrollment idStudent="AL104" idSubject="AS009">
+    <grade>2.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL104" idSubject="AS010">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL108" idSubject="AS001">
+    <grade>1.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL108" idSubject="AS002">
+    <grade>3.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL108" idSubject="AS003">
+    <grade>2.83</grade>
+  </enrollment>
+  <enrollment idStudent="AL108" idSubject="AS004">
+    <grade>5.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL108" idSubject="AS005">
+    <grade>1.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL108" idSubject="AS006">
+    <grade>2.28</grade>
+  </enrollment>
+  <enrollment idStudent="AL108" idSubject="AS007">
+    <grade>7.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL108" idSubject="AS008">
+    <grade>6.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL108" idSubject="AS009">
+    <grade>1.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL108" idSubject="AS010">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL118" idSubject="AS001">
+    <grade>5.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL118" idSubject="AS002">
+    <grade>5.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL118" idSubject="AS003">
+    <grade>3.29</grade>
+  </enrollment>
+  <enrollment idStudent="AL118" idSubject="AS004">
+    <grade>8.89</grade>
+  </enrollment>
+  <enrollment idStudent="AL118" idSubject="AS005">
+    <grade>8.03</grade>
+  </enrollment>
+  <enrollment idStudent="AL118" idSubject="AS006">
+    <grade>2.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL118" idSubject="AS007">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL118" idSubject="AS008">
+    <grade>9.37</grade>
+  </enrollment>
+  <enrollment idStudent="AL118" idSubject="AS009">
+    <grade>7.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL118" idSubject="AS010">
+    <grade>7.08</grade>
+  </enrollment>
+  <enrollment idStudent="AL132" idSubject="AS001">
+    <grade>6.93</grade>
+  </enrollment>
+  <enrollment idStudent="AL132" idSubject="AS002">
+    <grade>8.83</grade>
+  </enrollment>
+  <enrollment idStudent="AL132" idSubject="AS003">
+    <grade>6.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL132" idSubject="AS004">
+    <grade>8.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL132" idSubject="AS005">
+    <grade>3.37</grade>
+  </enrollment>
+  <enrollment idStudent="AL132" idSubject="AS006">
+    <grade>6.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL132" idSubject="AS007">
+    <grade>6.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL132" idSubject="AS008">
+    <grade>4.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL132" idSubject="AS009">
+    <grade>8.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL132" idSubject="AS010">
+    <grade>2.29</grade>
+  </enrollment>
+  <enrollment idStudent="AL138" idSubject="AS001">
+    <grade>1.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL138" idSubject="AS002">
+    <grade>6.12</grade>
+  </enrollment>
+  <enrollment idStudent="AL138" idSubject="AS003">
+    <grade>6.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL138" idSubject="AS004">
+    <grade>8.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL138" idSubject="AS005">
+    <grade>1.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL138" idSubject="AS006">
+    <grade>4.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL138" idSubject="AS007">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL138" idSubject="AS008">
+    <grade>7.01</grade>
+  </enrollment>
+  <enrollment idStudent="AL138" idSubject="AS009">
+    <grade>8.86</grade>
+  </enrollment>
+  <enrollment idStudent="AL138" idSubject="AS010">
+    <grade>5.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL142" idSubject="AS001">
+    <grade>3.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL142" idSubject="AS002">
+    <grade>9.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL142" idSubject="AS003">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL142" idSubject="AS004">
+    <grade>1.46</grade>
+  </enrollment>
+  <enrollment idStudent="AL142" idSubject="AS005">
+    <grade>7.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL142" idSubject="AS006">
+    <grade>3.72</grade>
+  </enrollment>
+  <enrollment idStudent="AL142" idSubject="AS007">
+    <grade>1.71</grade>
+  </enrollment>
+  <enrollment idStudent="AL142" idSubject="AS008">
+    <grade>2.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL142" idSubject="AS009">
+    <grade>2.01</grade>
+  </enrollment>
+  <enrollment idStudent="AL142" idSubject="AS010">
+    <grade>5.49</grade>
+  </enrollment>
+  <enrollment idStudent="AL147" idSubject="AS001">
+    <grade>1.28</grade>
+  </enrollment>
+  <enrollment idStudent="AL147" idSubject="AS002">
+    <grade>3.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL147" idSubject="AS003">
+    <grade>7.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL147" idSubject="AS004">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL147" idSubject="AS005">
+    <grade>2.56</grade>
+  </enrollment>
+  <enrollment idStudent="AL147" idSubject="AS006">
+    <grade>4.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL147" idSubject="AS007">
+    <grade>9.48</grade>
+  </enrollment>
+  <enrollment idStudent="AL147" idSubject="AS008">
+    <grade>2.87</grade>
+  </enrollment>
+  <enrollment idStudent="AL147" idSubject="AS009">
+    <grade>3.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL147" idSubject="AS010">
+    <grade>5.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL165" idSubject="AS001">
+    <grade>3.89</grade>
+  </enrollment>
+  <enrollment idStudent="AL165" idSubject="AS002">
+    <grade>2.14</grade>
+  </enrollment>
+  <enrollment idStudent="AL165" idSubject="AS003">
+    <grade>1.76</grade>
+  </enrollment>
+  <enrollment idStudent="AL165" idSubject="AS004">
+    <grade>1.79</grade>
+  </enrollment>
+  <enrollment idStudent="AL165" idSubject="AS005">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL165" idSubject="AS006">
+    <grade>4.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL165" idSubject="AS007">
+    <grade>4.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL165" idSubject="AS008">
+    <grade>8.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL165" idSubject="AS009">
+    <grade>3.62</grade>
+  </enrollment>
+  <enrollment idStudent="AL165" idSubject="AS010">
+    <grade>3.24</grade>
+  </enrollment>
+  <enrollment idStudent="AL187" idSubject="AS001">
+    <grade>8.49</grade>
+  </enrollment>
+  <enrollment idStudent="AL187" idSubject="AS002">
+    <grade>5.53</grade>
+  </enrollment>
+  <enrollment idStudent="AL187" idSubject="AS003">
+    <grade>2.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL187" idSubject="AS004">
+    <grade>6.19</grade>
+  </enrollment>
+  <enrollment idStudent="AL187" idSubject="AS005">
+    <grade>7.19</grade>
+  </enrollment>
+  <enrollment idStudent="AL187" idSubject="AS006">
+    <grade>8.71</grade>
+  </enrollment>
+  <enrollment idStudent="AL187" idSubject="AS007">
+    <grade>1.18</grade>
+  </enrollment>
+  <enrollment idStudent="AL187" idSubject="AS008">
+    <grade>5.37</grade>
+  </enrollment>
+  <enrollment idStudent="AL187" idSubject="AS009">
+    <grade>3.33</grade>
+  </enrollment>
+  <enrollment idStudent="AL187" idSubject="AS010">
+    <grade>3.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL189" idSubject="AS001">
+    <grade>6.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL189" idSubject="AS002">
+    <grade>7.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL189" idSubject="AS003">
+    <grade>7.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL189" idSubject="AS004">
+    <grade>4.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL189" idSubject="AS005">
+    <grade>1.27</grade>
+  </enrollment>
+  <enrollment idStudent="AL189" idSubject="AS006">
+    <grade>9.19</grade>
+  </enrollment>
+  <enrollment idStudent="AL189" idSubject="AS007">
+    <grade>2.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL189" idSubject="AS008">
+    <grade>3.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL189" idSubject="AS009">
+    <grade>2.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL189" idSubject="AS010">
+    <grade>6.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL194" idSubject="AS001">
+    <grade>3.27</grade>
+  </enrollment>
+  <enrollment idStudent="AL194" idSubject="AS002">
+    <grade>4.34</grade>
+  </enrollment>
+  <enrollment idStudent="AL194" idSubject="AS003">
+    <grade>1.26</grade>
+  </enrollment>
+  <enrollment idStudent="AL194" idSubject="AS004">
+    <grade>3.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL194" idSubject="AS005">
+    <grade>1.72</grade>
+  </enrollment>
+  <enrollment idStudent="AL194" idSubject="AS006">
+    <grade>1.46</grade>
+  </enrollment>
+  <enrollment idStudent="AL194" idSubject="AS007">
+    <grade>2.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL194" idSubject="AS008">
+    <grade>9.34</grade>
+  </enrollment>
+  <enrollment idStudent="AL194" idSubject="AS009">
+    <grade>8.87</grade>
+  </enrollment>
+  <enrollment idStudent="AL194" idSubject="AS010">
+    <grade>5.98</grade>
+  </enrollment>
+  <enrollment idStudent="AL007" idSubject="AS011">
+    <grade>2.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL007" idSubject="AS012">
+    <grade>4.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL007" idSubject="AS013">
+    <grade>9.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL007" idSubject="AS014">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL007" idSubject="AS015">
+    <grade>9.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL007" idSubject="AS016">
+    <grade>9.83</grade>
+  </enrollment>
+  <enrollment idStudent="AL007" idSubject="AS017">
+    <grade>6.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL007" idSubject="AS018">
+    <grade>9.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL007" idSubject="AS019">
+    <grade>8.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL007" idSubject="AS020">
+    <grade>9.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL010" idSubject="AS011">
+    <grade>9.68</grade>
+  </enrollment>
+  <enrollment idStudent="AL010" idSubject="AS012">
+    <grade>5.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL010" idSubject="AS013">
+    <grade>3.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL010" idSubject="AS014">
+    <grade>1.86</grade>
+  </enrollment>
+  <enrollment idStudent="AL010" idSubject="AS015">
+    <grade>3.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL010" idSubject="AS016">
+    <grade>8.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL010" idSubject="AS017">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL010" idSubject="AS018">
+    <grade>5.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL010" idSubject="AS019">
+    <grade>6.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL010" idSubject="AS020">
+    <grade>2.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL011" idSubject="AS011">
+    <grade>9.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL011" idSubject="AS012">
+    <grade>1.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL011" idSubject="AS013">
+    <grade>9.76</grade>
+  </enrollment>
+  <enrollment idStudent="AL011" idSubject="AS014">
+    <grade>6.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL011" idSubject="AS015">
+    <grade>5.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL011" idSubject="AS016">
+    <grade>1.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL011" idSubject="AS017">
+    <grade>3.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL011" idSubject="AS018">
+    <grade>9.08</grade>
+  </enrollment>
+  <enrollment idStudent="AL011" idSubject="AS019">
+    <grade>5.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL011" idSubject="AS020">
+    <grade>8.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL025" idSubject="AS011">
+    <grade>2.26</grade>
+  </enrollment>
+  <enrollment idStudent="AL025" idSubject="AS012">
+    <grade>3.69</grade>
+  </enrollment>
+  <enrollment idStudent="AL025" idSubject="AS013">
+    <grade>7.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL025" idSubject="AS014">
+    <grade>2.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL025" idSubject="AS015">
+    <grade>2.34</grade>
+  </enrollment>
+  <enrollment idStudent="AL025" idSubject="AS016">
+    <grade>8.68</grade>
+  </enrollment>
+  <enrollment idStudent="AL025" idSubject="AS017">
+    <grade>1.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL025" idSubject="AS018">
+    <grade>5.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL025" idSubject="AS019">
+    <grade>7.62</grade>
+  </enrollment>
+  <enrollment idStudent="AL025" idSubject="AS020">
+    <grade>6.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL027" idSubject="AS011">
+    <grade>1.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL027" idSubject="AS012">
+    <grade>4.26</grade>
+  </enrollment>
+  <enrollment idStudent="AL027" idSubject="AS013">
+    <grade>8.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL027" idSubject="AS014">
+    <grade>9.12</grade>
+  </enrollment>
+  <enrollment idStudent="AL027" idSubject="AS015">
+    <grade>2.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL027" idSubject="AS016">
+    <grade>6.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL027" idSubject="AS017">
+    <grade>3.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL027" idSubject="AS018">
+    <grade>7.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL027" idSubject="AS019">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL027" idSubject="AS020">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL030" idSubject="AS011">
+    <grade>7.97</grade>
+  </enrollment>
+  <enrollment idStudent="AL030" idSubject="AS012">
+    <grade>7.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL030" idSubject="AS013">
+    <grade>3.49</grade>
+  </enrollment>
+  <enrollment idStudent="AL030" idSubject="AS014">
+    <grade>1.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL030" idSubject="AS015">
+    <grade>6.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL030" idSubject="AS016">
+    <grade>2.18</grade>
+  </enrollment>
+  <enrollment idStudent="AL030" idSubject="AS017">
+    <grade>8.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL030" idSubject="AS018">
+    <grade>5.86</grade>
+  </enrollment>
+  <enrollment idStudent="AL030" idSubject="AS019">
+    <grade>9.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL030" idSubject="AS020">
+    <grade>3.74</grade>
+  </enrollment>
+  <enrollment idStudent="AL051" idSubject="AS011">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL051" idSubject="AS012">
+    <grade>3.24</grade>
+  </enrollment>
+  <enrollment idStudent="AL051" idSubject="AS013">
+    <grade>6.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL051" idSubject="AS014">
+    <grade>3.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL051" idSubject="AS015">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL051" idSubject="AS016">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL051" idSubject="AS017">
+    <grade>6.01</grade>
+  </enrollment>
+  <enrollment idStudent="AL051" idSubject="AS018">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL051" idSubject="AS019">
+    <grade>8.18</grade>
+  </enrollment>
+  <enrollment idStudent="AL051" idSubject="AS020">
+    <grade>9.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL054" idSubject="AS011">
+    <grade>5.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL054" idSubject="AS012">
+    <grade>5.59</grade>
+  </enrollment>
+  <enrollment idStudent="AL054" idSubject="AS013">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL054" idSubject="AS014">
+    <grade>7.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL054" idSubject="AS015">
+    <grade>5.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL054" idSubject="AS016">
+    <grade>8.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL054" idSubject="AS017">
+    <grade>3.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL054" idSubject="AS018">
+    <grade>5.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL054" idSubject="AS019">
+    <grade>1.58</grade>
+  </enrollment>
+  <enrollment idStudent="AL054" idSubject="AS020">
+    <grade>2.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL064" idSubject="AS011">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL064" idSubject="AS012">
+    <grade>6.72</grade>
+  </enrollment>
+  <enrollment idStudent="AL064" idSubject="AS013">
+    <grade>1.19</grade>
+  </enrollment>
+  <enrollment idStudent="AL064" idSubject="AS014">
+    <grade>3.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL064" idSubject="AS015">
+    <grade>6.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL064" idSubject="AS016">
+    <grade>1.72</grade>
+  </enrollment>
+  <enrollment idStudent="AL064" idSubject="AS017">
+    <grade>8.14</grade>
+  </enrollment>
+  <enrollment idStudent="AL064" idSubject="AS018">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL064" idSubject="AS019">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL064" idSubject="AS020">
+    <grade>8.66</grade>
+  </enrollment>
+  <enrollment idStudent="AL079" idSubject="AS011">
+    <grade>9.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL079" idSubject="AS012">
+    <grade>4.03</grade>
+  </enrollment>
+  <enrollment idStudent="AL079" idSubject="AS013">
+    <grade>9.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL079" idSubject="AS014">
+    <grade>9.83</grade>
+  </enrollment>
+  <enrollment idStudent="AL079" idSubject="AS015">
+    <grade>9.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL079" idSubject="AS016">
+    <grade>1.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL079" idSubject="AS017">
+    <grade>2.87</grade>
+  </enrollment>
+  <enrollment idStudent="AL079" idSubject="AS018">
+    <grade>4.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL079" idSubject="AS019">
+    <grade>5.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL079" idSubject="AS020">
+    <grade>6.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL099" idSubject="AS011">
+    <grade>6.12</grade>
+  </enrollment>
+  <enrollment idStudent="AL099" idSubject="AS012">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL099" idSubject="AS013">
+    <grade>6.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL099" idSubject="AS014">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL099" idSubject="AS015">
+    <grade>8.53</grade>
+  </enrollment>
+  <enrollment idStudent="AL099" idSubject="AS016">
+    <grade>2.46</grade>
+  </enrollment>
+  <enrollment idStudent="AL099" idSubject="AS017">
+    <grade>6.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL099" idSubject="AS018">
+    <grade>5.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL099" idSubject="AS019">
+    <grade>4.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL099" idSubject="AS020">
+    <grade>7.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL100" idSubject="AS011">
+    <grade>1.48</grade>
+  </enrollment>
+  <enrollment idStudent="AL100" idSubject="AS012">
+    <grade>7.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL100" idSubject="AS013">
+    <grade>3.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL100" idSubject="AS014">
+    <grade>7.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL100" idSubject="AS015">
+    <grade>2.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL100" idSubject="AS016">
+    <grade>1.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL100" idSubject="AS017">
+    <grade>7.05</grade>
+  </enrollment>
+  <enrollment idStudent="AL100" idSubject="AS018">
+    <grade>2.05</grade>
+  </enrollment>
+  <enrollment idStudent="AL100" idSubject="AS019">
+    <grade>1.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL100" idSubject="AS020">
+    <grade>4.76</grade>
+  </enrollment>
+  <enrollment idStudent="AL101" idSubject="AS011">
+    <grade>7.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL101" idSubject="AS012">
+    <grade>6.14</grade>
+  </enrollment>
+  <enrollment idStudent="AL101" idSubject="AS013">
+    <grade>4.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL101" idSubject="AS014">
+    <grade>8.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL101" idSubject="AS015">
+    <grade>9.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL101" idSubject="AS016">
+    <grade>5.87</grade>
+  </enrollment>
+  <enrollment idStudent="AL101" idSubject="AS017">
+    <grade>3.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL101" idSubject="AS018">
+    <grade>1.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL101" idSubject="AS019">
+    <grade>4.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL101" idSubject="AS020">
+    <grade>5.89</grade>
+  </enrollment>
+  <enrollment idStudent="AL102" idSubject="AS011">
+    <grade>8.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL102" idSubject="AS012">
+    <grade>4.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL102" idSubject="AS013">
+    <grade>5.44</grade>
+  </enrollment>
+  <enrollment idStudent="AL102" idSubject="AS014">
+    <grade>9.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL102" idSubject="AS015">
+    <grade>4.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL102" idSubject="AS016">
+    <grade>5.58</grade>
+  </enrollment>
+  <enrollment idStudent="AL102" idSubject="AS017">
+    <grade>3.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL102" idSubject="AS018">
+    <grade>4.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL102" idSubject="AS019">
+    <grade>3.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL102" idSubject="AS020">
+    <grade>4.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL106" idSubject="AS011">
+    <grade>5.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL106" idSubject="AS012">
+    <grade>2.13</grade>
+  </enrollment>
+  <enrollment idStudent="AL106" idSubject="AS013">
+    <grade>9.86</grade>
+  </enrollment>
+  <enrollment idStudent="AL106" idSubject="AS014">
+    <grade>4.73</grade>
+  </enrollment>
+  <enrollment idStudent="AL106" idSubject="AS015">
+    <grade>1.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL106" idSubject="AS016">
+    <grade>3.05</grade>
+  </enrollment>
+  <enrollment idStudent="AL106" idSubject="AS017">
+    <grade>4.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL106" idSubject="AS018">
+    <grade>9.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL106" idSubject="AS019">
+    <grade>4.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL106" idSubject="AS020">
+    <grade>8.53</grade>
+  </enrollment>
+  <enrollment idStudent="AL112" idSubject="AS011">
+    <grade>4.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL112" idSubject="AS012">
+    <grade>2.26</grade>
+  </enrollment>
+  <enrollment idStudent="AL112" idSubject="AS013">
+    <grade>4.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL112" idSubject="AS014">
+    <grade>9.89</grade>
+  </enrollment>
+  <enrollment idStudent="AL112" idSubject="AS015">
+    <grade>5.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL112" idSubject="AS016">
+    <grade>1.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL112" idSubject="AS017">
+    <grade>8.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL112" idSubject="AS018">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL112" idSubject="AS019">
+    <grade>5.37</grade>
+  </enrollment>
+  <enrollment idStudent="AL112" idSubject="AS020">
+    <grade>6.74</grade>
+  </enrollment>
+  <enrollment idStudent="AL113" idSubject="AS011">
+    <grade>6.93</grade>
+  </enrollment>
+  <enrollment idStudent="AL113" idSubject="AS012">
+    <grade>4.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL113" idSubject="AS013">
+    <grade>2.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL113" idSubject="AS014">
+    <grade>1.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL113" idSubject="AS015">
+    <grade>4.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL113" idSubject="AS016">
+    <grade>1.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL113" idSubject="AS017">
+    <grade>8.76</grade>
+  </enrollment>
+  <enrollment idStudent="AL113" idSubject="AS018">
+    <grade>2.08</grade>
+  </enrollment>
+  <enrollment idStudent="AL113" idSubject="AS019">
+    <grade>3.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL113" idSubject="AS020">
+    <grade>6.14</grade>
+  </enrollment>
+  <enrollment idStudent="AL119" idSubject="AS011">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL119" idSubject="AS012">
+    <grade>4.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL119" idSubject="AS013">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL119" idSubject="AS014">
+    <grade>1.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL119" idSubject="AS015">
+    <grade>4.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL119" idSubject="AS016">
+    <grade>5.68</grade>
+  </enrollment>
+  <enrollment idStudent="AL119" idSubject="AS017">
+    <grade>3.53</grade>
+  </enrollment>
+  <enrollment idStudent="AL119" idSubject="AS018">
+    <grade>2.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL119" idSubject="AS019">
+    <grade>8.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL119" idSubject="AS020">
+    <grade>9.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL123" idSubject="AS011">
+    <grade>5.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL123" idSubject="AS012">
+    <grade>6.29</grade>
+  </enrollment>
+  <enrollment idStudent="AL123" idSubject="AS013">
+    <grade>2.92</grade>
+  </enrollment>
+  <enrollment idStudent="AL123" idSubject="AS014">
+    <grade>9.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL123" idSubject="AS015">
+    <grade>1.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL123" idSubject="AS016">
+    <grade>1.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL123" idSubject="AS017">
+    <grade>4.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL123" idSubject="AS018">
+    <grade>3.92</grade>
+  </enrollment>
+  <enrollment idStudent="AL123" idSubject="AS019">
+    <grade>9.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL123" idSubject="AS020">
+    <grade>8.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL131" idSubject="AS011">
+    <grade>3.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL131" idSubject="AS012">
+    <grade>1.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL131" idSubject="AS013">
+    <grade>2.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL131" idSubject="AS014">
+    <grade>9.03</grade>
+  </enrollment>
+  <enrollment idStudent="AL131" idSubject="AS015">
+    <grade>2.03</grade>
+  </enrollment>
+  <enrollment idStudent="AL131" idSubject="AS016">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL131" idSubject="AS017">
+    <grade>1.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL131" idSubject="AS018">
+    <grade>8.86</grade>
+  </enrollment>
+  <enrollment idStudent="AL131" idSubject="AS019">
+    <grade>6.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL131" idSubject="AS020">
+    <grade>4.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL152" idSubject="AS011">
+    <grade>3.27</grade>
+  </enrollment>
+  <enrollment idStudent="AL152" idSubject="AS012">
+    <grade>7.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL152" idSubject="AS013">
+    <grade>6.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL152" idSubject="AS014">
+    <grade>9.97</grade>
+  </enrollment>
+  <enrollment idStudent="AL152" idSubject="AS015">
+    <grade>1.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL152" idSubject="AS016">
+    <grade>6.46</grade>
+  </enrollment>
+  <enrollment idStudent="AL152" idSubject="AS017">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL152" idSubject="AS018">
+    <grade>4.05</grade>
+  </enrollment>
+  <enrollment idStudent="AL152" idSubject="AS019">
+    <grade>2.79</grade>
+  </enrollment>
+  <enrollment idStudent="AL152" idSubject="AS020">
+    <grade>7.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL154" idSubject="AS011">
+    <grade>8.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL154" idSubject="AS012">
+    <grade>7.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL154" idSubject="AS013">
+    <grade>4.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL154" idSubject="AS014">
+    <grade>4.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL154" idSubject="AS015">
+    <grade>9.79</grade>
+  </enrollment>
+  <enrollment idStudent="AL154" idSubject="AS016">
+    <grade>3.08</grade>
+  </enrollment>
+  <enrollment idStudent="AL154" idSubject="AS017">
+    <grade>9.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL154" idSubject="AS018">
+    <grade>5.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL154" idSubject="AS019">
+    <grade>4.14</grade>
+  </enrollment>
+  <enrollment idStudent="AL154" idSubject="AS020">
+    <grade>9.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL160" idSubject="AS011">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL160" idSubject="AS012">
+    <grade>7.93</grade>
+  </enrollment>
+  <enrollment idStudent="AL160" idSubject="AS013">
+    <grade>1.89</grade>
+  </enrollment>
+  <enrollment idStudent="AL160" idSubject="AS014">
+    <grade>2.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL160" idSubject="AS015">
+    <grade>8.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL160" idSubject="AS016">
+    <grade>3.01</grade>
+  </enrollment>
+  <enrollment idStudent="AL160" idSubject="AS017">
+    <grade>4.59</grade>
+  </enrollment>
+  <enrollment idStudent="AL160" idSubject="AS018">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL160" idSubject="AS019">
+    <grade>2.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL160" idSubject="AS020">
+    <grade>4.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL161" idSubject="AS011">
+    <grade>4.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL161" idSubject="AS012">
+    <grade>7.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL161" idSubject="AS013">
+    <grade>3.37</grade>
+  </enrollment>
+  <enrollment idStudent="AL161" idSubject="AS014">
+    <grade>2.26</grade>
+  </enrollment>
+  <enrollment idStudent="AL161" idSubject="AS015">
+    <grade>4.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL161" idSubject="AS016">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL161" idSubject="AS017">
+    <grade>9.13</grade>
+  </enrollment>
+  <enrollment idStudent="AL161" idSubject="AS018">
+    <grade>4.58</grade>
+  </enrollment>
+  <enrollment idStudent="AL161" idSubject="AS019">
+    <grade>7.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL161" idSubject="AS020">
+    <grade>6.87</grade>
+  </enrollment>
+  <enrollment idStudent="AL166" idSubject="AS011">
+    <grade>5.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL166" idSubject="AS012">
+    <grade>1.27</grade>
+  </enrollment>
+  <enrollment idStudent="AL166" idSubject="AS013">
+    <grade>6.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL166" idSubject="AS014">
+    <grade>7.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL166" idSubject="AS015">
+    <grade>1.18</grade>
+  </enrollment>
+  <enrollment idStudent="AL166" idSubject="AS016">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL166" idSubject="AS017">
+    <grade>7.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL166" idSubject="AS018">
+    <grade>9.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL166" idSubject="AS019">
+    <grade>7.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL166" idSubject="AS020">
+    <grade>7.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL167" idSubject="AS011">
+    <grade>3.92</grade>
+  </enrollment>
+  <enrollment idStudent="AL167" idSubject="AS012">
+    <grade>3.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL167" idSubject="AS013">
+    <grade>2.12</grade>
+  </enrollment>
+  <enrollment idStudent="AL167" idSubject="AS014">
+    <grade>2.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL167" idSubject="AS015">
+    <grade>7.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL167" idSubject="AS016">
+    <grade>8.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL167" idSubject="AS017">
+    <grade>9.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL167" idSubject="AS018">
+    <grade>8.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL167" idSubject="AS019">
+    <grade>7.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL167" idSubject="AS020">
+    <grade>6.27</grade>
+  </enrollment>
+  <enrollment idStudent="AL170" idSubject="AS011">
+    <grade>3.69</grade>
+  </enrollment>
+  <enrollment idStudent="AL170" idSubject="AS012">
+    <grade>2.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL170" idSubject="AS013">
+    <grade>8.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL170" idSubject="AS014">
+    <grade>5.69</grade>
+  </enrollment>
+  <enrollment idStudent="AL170" idSubject="AS015">
+    <grade>6.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL170" idSubject="AS016">
+    <grade>5.18</grade>
+  </enrollment>
+  <enrollment idStudent="AL170" idSubject="AS017">
+    <grade>9.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL170" idSubject="AS018">
+    <grade>2.79</grade>
+  </enrollment>
+  <enrollment idStudent="AL170" idSubject="AS019">
+    <grade>7.01</grade>
+  </enrollment>
+  <enrollment idStudent="AL170" idSubject="AS020">
+    <grade>4.44</grade>
+  </enrollment>
+  <enrollment idStudent="AL177" idSubject="AS011">
+    <grade>6.03</grade>
+  </enrollment>
+  <enrollment idStudent="AL177" idSubject="AS012">
+    <grade>1.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL177" idSubject="AS013">
+    <grade>3.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL177" idSubject="AS014">
+    <grade>6.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL177" idSubject="AS015">
+    <grade>8.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL177" idSubject="AS016">
+    <grade>5.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL177" idSubject="AS017">
+    <grade>2.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL177" idSubject="AS018">
+    <grade>3.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL177" idSubject="AS019">
+    <grade>2.37</grade>
+  </enrollment>
+  <enrollment idStudent="AL177" idSubject="AS020">
+    <grade>4.59</grade>
+  </enrollment>
+  <enrollment idStudent="AL185" idSubject="AS011">
+    <grade>1.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL185" idSubject="AS012">
+    <grade>1.48</grade>
+  </enrollment>
+  <enrollment idStudent="AL185" idSubject="AS013">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL185" idSubject="AS014">
+    <grade>9.73</grade>
+  </enrollment>
+  <enrollment idStudent="AL185" idSubject="AS015">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL185" idSubject="AS016">
+    <grade>6.73</grade>
+  </enrollment>
+  <enrollment idStudent="AL185" idSubject="AS017">
+    <grade>9.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL185" idSubject="AS018">
+    <grade>8.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL185" idSubject="AS019">
+    <grade>1.26</grade>
+  </enrollment>
+  <enrollment idStudent="AL185" idSubject="AS020">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL193" idSubject="AS011">
+    <grade>4.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL193" idSubject="AS012">
+    <grade>7.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL193" idSubject="AS013">
+    <grade>2.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL193" idSubject="AS014">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL193" idSubject="AS015">
+    <grade>6.79</grade>
+  </enrollment>
+  <enrollment idStudent="AL193" idSubject="AS016">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL193" idSubject="AS017">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL193" idSubject="AS018">
+    <grade>3.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL193" idSubject="AS019">
+    <grade>9.58</grade>
+  </enrollment>
+  <enrollment idStudent="AL193" idSubject="AS020">
+    <grade>8.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL197" idSubject="AS011">
+    <grade>7.59</grade>
+  </enrollment>
+  <enrollment idStudent="AL197" idSubject="AS012">
+    <grade>3.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL197" idSubject="AS013">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL197" idSubject="AS014">
+    <grade>6.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL197" idSubject="AS015">
+    <grade>8.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL197" idSubject="AS016">
+    <grade>5.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL197" idSubject="AS017">
+    <grade>1.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL197" idSubject="AS018">
+    <grade>6.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL197" idSubject="AS019">
+    <grade>7.92</grade>
+  </enrollment>
+  <enrollment idStudent="AL197" idSubject="AS020">
+    <grade>1.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL004" idSubject="AS021">
+    <grade>4.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL004" idSubject="AS022">
+    <grade>9.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL004" idSubject="AS023">
+    <grade>7.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL004" idSubject="AS024">
+    <grade>5.76</grade>
+  </enrollment>
+  <enrollment idStudent="AL004" idSubject="AS025">
+    <grade>3.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL004" idSubject="AS026">
+    <grade>6.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL004" idSubject="AS027">
+    <grade>6.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL004" idSubject="AS028">
+    <grade>9.76</grade>
+  </enrollment>
+  <enrollment idStudent="AL004" idSubject="AS029">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL004" idSubject="AS030">
+    <grade>4.44</grade>
+  </enrollment>
+  <enrollment idStudent="AL008" idSubject="AS021">
+    <grade>8.29</grade>
+  </enrollment>
+  <enrollment idStudent="AL008" idSubject="AS022">
+    <grade>4.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL008" idSubject="AS023">
+    <grade>4.37</grade>
+  </enrollment>
+  <enrollment idStudent="AL008" idSubject="AS024">
+    <grade>5.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL008" idSubject="AS025">
+    <grade>8.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL008" idSubject="AS026">
+    <grade>4.24</grade>
+  </enrollment>
+  <enrollment idStudent="AL008" idSubject="AS027">
+    <grade>8.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL008" idSubject="AS028">
+    <grade>4.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL008" idSubject="AS029">
+    <grade>9.28</grade>
+  </enrollment>
+  <enrollment idStudent="AL008" idSubject="AS030">
+    <grade>6.18</grade>
+  </enrollment>
+  <enrollment idStudent="AL028" idSubject="AS021">
+    <grade>6.86</grade>
+  </enrollment>
+  <enrollment idStudent="AL028" idSubject="AS022">
+    <grade>8.27</grade>
+  </enrollment>
+  <enrollment idStudent="AL028" idSubject="AS023">
+    <grade>8.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL028" idSubject="AS024">
+    <grade>6.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL028" idSubject="AS025">
+    <grade>3.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL028" idSubject="AS026">
+    <grade>7.93</grade>
+  </enrollment>
+  <enrollment idStudent="AL028" idSubject="AS027">
+    <grade>3.48</grade>
+  </enrollment>
+  <enrollment idStudent="AL028" idSubject="AS028">
+    <grade>2.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL028" idSubject="AS029">
+    <grade>4.48</grade>
+  </enrollment>
+  <enrollment idStudent="AL028" idSubject="AS030">
+    <grade>8.44</grade>
+  </enrollment>
+  <enrollment idStudent="AL031" idSubject="AS021">
+    <grade>8.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL031" idSubject="AS022">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL031" idSubject="AS023">
+    <grade>9.58</grade>
+  </enrollment>
+  <enrollment idStudent="AL031" idSubject="AS024">
+    <grade>9.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL031" idSubject="AS025">
+    <grade>8.89</grade>
+  </enrollment>
+  <enrollment idStudent="AL031" idSubject="AS026">
+    <grade>3.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL031" idSubject="AS027">
+    <grade>5.14</grade>
+  </enrollment>
+  <enrollment idStudent="AL031" idSubject="AS028">
+    <grade>7.58</grade>
+  </enrollment>
+  <enrollment idStudent="AL031" idSubject="AS029">
+    <grade>9.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL031" idSubject="AS030">
+    <grade>5.68</grade>
+  </enrollment>
+  <enrollment idStudent="AL034" idSubject="AS021">
+    <grade>2.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL034" idSubject="AS022">
+    <grade>4.49</grade>
+  </enrollment>
+  <enrollment idStudent="AL034" idSubject="AS023">
+    <grade>4.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL034" idSubject="AS024">
+    <grade>4.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL034" idSubject="AS025">
+    <grade>4.34</grade>
+  </enrollment>
+  <enrollment idStudent="AL034" idSubject="AS026">
+    <grade>4.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL034" idSubject="AS027">
+    <grade>4.18</grade>
+  </enrollment>
+  <enrollment idStudent="AL034" idSubject="AS028">
+    <grade>7.49</grade>
+  </enrollment>
+  <enrollment idStudent="AL034" idSubject="AS029">
+    <grade>1.48</grade>
+  </enrollment>
+  <enrollment idStudent="AL034" idSubject="AS030">
+    <grade>4.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL043" idSubject="AS021">
+    <grade>7.19</grade>
+  </enrollment>
+  <enrollment idStudent="AL043" idSubject="AS022">
+    <grade>3.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL043" idSubject="AS023">
+    <grade>4.62</grade>
+  </enrollment>
+  <enrollment idStudent="AL043" idSubject="AS024">
+    <grade>2.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL043" idSubject="AS025">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL043" idSubject="AS026">
+    <grade>2.28</grade>
+  </enrollment>
+  <enrollment idStudent="AL043" idSubject="AS027">
+    <grade>9.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL043" idSubject="AS028">
+    <grade>7.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL043" idSubject="AS029">
+    <grade>4.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL043" idSubject="AS030">
+    <grade>8.44</grade>
+  </enrollment>
+  <enrollment idStudent="AL044" idSubject="AS021">
+    <grade>1.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL044" idSubject="AS022">
+    <grade>4.24</grade>
+  </enrollment>
+  <enrollment idStudent="AL044" idSubject="AS023">
+    <grade>7.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL044" idSubject="AS024">
+    <grade>4.46</grade>
+  </enrollment>
+  <enrollment idStudent="AL044" idSubject="AS025">
+    <grade>2.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL044" idSubject="AS026">
+    <grade>8.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL044" idSubject="AS027">
+    <grade>9.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL044" idSubject="AS028">
+    <grade>2.28</grade>
+  </enrollment>
+  <enrollment idStudent="AL044" idSubject="AS029">
+    <grade>3.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL044" idSubject="AS030">
+    <grade>8.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL047" idSubject="AS021">
+    <grade>9.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL047" idSubject="AS022">
+    <grade>6.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL047" idSubject="AS023">
+    <grade>5.29</grade>
+  </enrollment>
+  <enrollment idStudent="AL047" idSubject="AS024">
+    <grade>2.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL047" idSubject="AS025">
+    <grade>2.89</grade>
+  </enrollment>
+  <enrollment idStudent="AL047" idSubject="AS026">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL047" idSubject="AS027">
+    <grade>7.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL047" idSubject="AS028">
+    <grade>6.49</grade>
+  </enrollment>
+  <enrollment idStudent="AL047" idSubject="AS029">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL047" idSubject="AS030">
+    <grade>3.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL050" idSubject="AS021">
+    <grade>7.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL050" idSubject="AS022">
+    <grade>3.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL050" idSubject="AS023">
+    <grade>3.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL050" idSubject="AS024">
+    <grade>8.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL050" idSubject="AS025">
+    <grade>8.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL050" idSubject="AS026">
+    <grade>3.29</grade>
+  </enrollment>
+  <enrollment idStudent="AL050" idSubject="AS027">
+    <grade>8.92</grade>
+  </enrollment>
+  <enrollment idStudent="AL050" idSubject="AS028">
+    <grade>4.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL050" idSubject="AS029">
+    <grade>6.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL050" idSubject="AS030">
+    <grade>8.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL055" idSubject="AS021">
+    <grade>7.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL055" idSubject="AS022">
+    <grade>5.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL055" idSubject="AS023">
+    <grade>6.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL055" idSubject="AS024">
+    <grade>1.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL055" idSubject="AS025">
+    <grade>5.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL055" idSubject="AS026">
+    <grade>6.01</grade>
+  </enrollment>
+  <enrollment idStudent="AL055" idSubject="AS027">
+    <grade>8.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL055" idSubject="AS028">
+    <grade>6.87</grade>
+  </enrollment>
+  <enrollment idStudent="AL055" idSubject="AS029">
+    <grade>6.58</grade>
+  </enrollment>
+  <enrollment idStudent="AL055" idSubject="AS030">
+    <grade>8.19</grade>
+  </enrollment>
+  <enrollment idStudent="AL059" idSubject="AS021">
+    <grade>5.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL059" idSubject="AS022">
+    <grade>8.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL059" idSubject="AS023">
+    <grade>2.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL059" idSubject="AS024">
+    <grade>6.73</grade>
+  </enrollment>
+  <enrollment idStudent="AL059" idSubject="AS025">
+    <grade>7.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL059" idSubject="AS026">
+    <grade>6.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL059" idSubject="AS027">
+    <grade>4.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL059" idSubject="AS028">
+    <grade>1.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL059" idSubject="AS029">
+    <grade>5.98</grade>
+  </enrollment>
+  <enrollment idStudent="AL059" idSubject="AS030">
+    <grade>7.12</grade>
+  </enrollment>
+  <enrollment idStudent="AL071" idSubject="AS021">
+    <grade>1.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL071" idSubject="AS022">
+    <grade>7.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL071" idSubject="AS023">
+    <grade>8.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL071" idSubject="AS024">
+    <grade>1.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL071" idSubject="AS025">
+    <grade>6.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL071" idSubject="AS026">
+    <grade>6.69</grade>
+  </enrollment>
+  <enrollment idStudent="AL071" idSubject="AS027">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL071" idSubject="AS028">
+    <grade>5.97</grade>
+  </enrollment>
+  <enrollment idStudent="AL071" idSubject="AS029">
+    <grade>8.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL071" idSubject="AS030">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL072" idSubject="AS021">
+    <grade>8.73</grade>
+  </enrollment>
+  <enrollment idStudent="AL072" idSubject="AS022">
+    <grade>2.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL072" idSubject="AS023">
+    <grade>9.48</grade>
+  </enrollment>
+  <enrollment idStudent="AL072" idSubject="AS024">
+    <grade>3.73</grade>
+  </enrollment>
+  <enrollment idStudent="AL072" idSubject="AS025">
+    <grade>2.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL072" idSubject="AS026">
+    <grade>9.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL072" idSubject="AS027">
+    <grade>3.79</grade>
+  </enrollment>
+  <enrollment idStudent="AL072" idSubject="AS028">
+    <grade>3.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL072" idSubject="AS029">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL072" idSubject="AS030">
+    <grade>7.68</grade>
+  </enrollment>
+  <enrollment idStudent="AL073" idSubject="AS021">
+    <grade>6.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL073" idSubject="AS022">
+    <grade>1.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL073" idSubject="AS023">
+    <grade>6.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL073" idSubject="AS024">
+    <grade>6.71</grade>
+  </enrollment>
+  <enrollment idStudent="AL073" idSubject="AS025">
+    <grade>5.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL073" idSubject="AS026">
+    <grade>1.56</grade>
+  </enrollment>
+  <enrollment idStudent="AL073" idSubject="AS027">
+    <grade>7.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL073" idSubject="AS028">
+    <grade>6.49</grade>
+  </enrollment>
+  <enrollment idStudent="AL073" idSubject="AS029">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL073" idSubject="AS030">
+    <grade>9.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL078" idSubject="AS021">
+    <grade>2.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL078" idSubject="AS022">
+    <grade>5.26</grade>
+  </enrollment>
+  <enrollment idStudent="AL078" idSubject="AS023">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL078" idSubject="AS024">
+    <grade>8.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL078" idSubject="AS025">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL078" idSubject="AS026">
+    <grade>7.33</grade>
+  </enrollment>
+  <enrollment idStudent="AL078" idSubject="AS027">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL078" idSubject="AS028">
+    <grade>8.33</grade>
+  </enrollment>
+  <enrollment idStudent="AL078" idSubject="AS029">
+    <grade>9.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL078" idSubject="AS030">
+    <grade>9.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL080" idSubject="AS021">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL080" idSubject="AS022">
+    <grade>9.79</grade>
+  </enrollment>
+  <enrollment idStudent="AL080" idSubject="AS023">
+    <grade>2.66</grade>
+  </enrollment>
+  <enrollment idStudent="AL080" idSubject="AS024">
+    <grade>4.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL080" idSubject="AS025">
+    <grade>2.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL080" idSubject="AS026">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL080" idSubject="AS027">
+    <grade>9.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL080" idSubject="AS028">
+    <grade>1.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL080" idSubject="AS029">
+    <grade>9.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL080" idSubject="AS030">
+    <grade>6.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL083" idSubject="AS021">
+    <grade>7.58</grade>
+  </enrollment>
+  <enrollment idStudent="AL083" idSubject="AS022">
+    <grade>8.97</grade>
+  </enrollment>
+  <enrollment idStudent="AL083" idSubject="AS023">
+    <grade>4.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL083" idSubject="AS024">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL083" idSubject="AS025">
+    <grade>6.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL083" idSubject="AS026">
+    <grade>7.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL083" idSubject="AS027">
+    <grade>6.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL083" idSubject="AS028">
+    <grade>7.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL083" idSubject="AS029">
+    <grade>1.68</grade>
+  </enrollment>
+  <enrollment idStudent="AL083" idSubject="AS030">
+    <grade>9.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL095" idSubject="AS021">
+    <grade>1.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL095" idSubject="AS022">
+    <grade>3.49</grade>
+  </enrollment>
+  <enrollment idStudent="AL095" idSubject="AS023">
+    <grade>4.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL095" idSubject="AS024">
+    <grade>9.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL095" idSubject="AS025">
+    <grade>2.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL095" idSubject="AS026">
+    <grade>7.05</grade>
+  </enrollment>
+  <enrollment idStudent="AL095" idSubject="AS027">
+    <grade>1.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL095" idSubject="AS028">
+    <grade>6.49</grade>
+  </enrollment>
+  <enrollment idStudent="AL095" idSubject="AS029">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL095" idSubject="AS030">
+    <grade>8.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL096" idSubject="AS021">
+    <grade>9.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL096" idSubject="AS022">
+    <grade>4.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL096" idSubject="AS023">
+    <grade>2.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL096" idSubject="AS024">
+    <grade>2.53</grade>
+  </enrollment>
+  <enrollment idStudent="AL096" idSubject="AS025">
+    <grade>3.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL096" idSubject="AS026">
+    <grade>3.13</grade>
+  </enrollment>
+  <enrollment idStudent="AL096" idSubject="AS027">
+    <grade>5.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL096" idSubject="AS028">
+    <grade>1.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL096" idSubject="AS029">
+    <grade>8.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL096" idSubject="AS030">
+    <grade>9.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL098" idSubject="AS021">
+    <grade>9.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL098" idSubject="AS022">
+    <grade>4.29</grade>
+  </enrollment>
+  <enrollment idStudent="AL098" idSubject="AS023">
+    <grade>9.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL098" idSubject="AS024">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL098" idSubject="AS025">
+    <grade>6.98</grade>
+  </enrollment>
+  <enrollment idStudent="AL098" idSubject="AS026">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL098" idSubject="AS027">
+    <grade>4.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL098" idSubject="AS028">
+    <grade>2.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL098" idSubject="AS029">
+    <grade>7.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL098" idSubject="AS030">
+    <grade>7.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL105" idSubject="AS021">
+    <grade>7.86</grade>
+  </enrollment>
+  <enrollment idStudent="AL105" idSubject="AS022">
+    <grade>7.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL105" idSubject="AS023">
+    <grade>4.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL105" idSubject="AS024">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL105" idSubject="AS025">
+    <grade>1.49</grade>
+  </enrollment>
+  <enrollment idStudent="AL105" idSubject="AS026">
+    <grade>7.14</grade>
+  </enrollment>
+  <enrollment idStudent="AL105" idSubject="AS027">
+    <grade>5.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL105" idSubject="AS028">
+    <grade>1.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL105" idSubject="AS029">
+    <grade>4.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL105" idSubject="AS030">
+    <grade>1.49</grade>
+  </enrollment>
+  <enrollment idStudent="AL110" idSubject="AS021">
+    <grade>5.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL110" idSubject="AS022">
+    <grade>4.59</grade>
+  </enrollment>
+  <enrollment idStudent="AL110" idSubject="AS023">
+    <grade>1.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL110" idSubject="AS024">
+    <grade>6.59</grade>
+  </enrollment>
+  <enrollment idStudent="AL110" idSubject="AS025">
+    <grade>6.18</grade>
+  </enrollment>
+  <enrollment idStudent="AL110" idSubject="AS026">
+    <grade>8.56</grade>
+  </enrollment>
+  <enrollment idStudent="AL110" idSubject="AS027">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL110" idSubject="AS028">
+    <grade>5.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL110" idSubject="AS029">
+    <grade>1.76</grade>
+  </enrollment>
+  <enrollment idStudent="AL110" idSubject="AS030">
+    <grade>9.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL122" idSubject="AS021">
+    <grade>4.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL122" idSubject="AS022">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL122" idSubject="AS023">
+    <grade>1.58</grade>
+  </enrollment>
+  <enrollment idStudent="AL122" idSubject="AS024">
+    <grade>1.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL122" idSubject="AS025">
+    <grade>7.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL122" idSubject="AS026">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL122" idSubject="AS027">
+    <grade>1.19</grade>
+  </enrollment>
+  <enrollment idStudent="AL122" idSubject="AS028">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL122" idSubject="AS029">
+    <grade>2.53</grade>
+  </enrollment>
+  <enrollment idStudent="AL122" idSubject="AS030">
+    <grade>3.28</grade>
+  </enrollment>
+  <enrollment idStudent="AL124" idSubject="AS021">
+    <grade>6.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL124" idSubject="AS022">
+    <grade>9.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL124" idSubject="AS023">
+    <grade>8.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL124" idSubject="AS024">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL124" idSubject="AS025">
+    <grade>9.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL124" idSubject="AS026">
+    <grade>7.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL124" idSubject="AS027">
+    <grade>8.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL124" idSubject="AS028">
+    <grade>7.24</grade>
+  </enrollment>
+  <enrollment idStudent="AL124" idSubject="AS029">
+    <grade>8.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL124" idSubject="AS030">
+    <grade>4.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL127" idSubject="AS021">
+    <grade>6.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL127" idSubject="AS022">
+    <grade>9.93</grade>
+  </enrollment>
+  <enrollment idStudent="AL127" idSubject="AS023">
+    <grade>9.18</grade>
+  </enrollment>
+  <enrollment idStudent="AL127" idSubject="AS024">
+    <grade>9.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL127" idSubject="AS025">
+    <grade>6.19</grade>
+  </enrollment>
+  <enrollment idStudent="AL127" idSubject="AS026">
+    <grade>4.93</grade>
+  </enrollment>
+  <enrollment idStudent="AL127" idSubject="AS027">
+    <grade>4.37</grade>
+  </enrollment>
+  <enrollment idStudent="AL127" idSubject="AS028">
+    <grade>2.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL127" idSubject="AS029">
+    <grade>7.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL127" idSubject="AS030">
+    <grade>3.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL134" idSubject="AS021">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL134" idSubject="AS022">
+    <grade>6.29</grade>
+  </enrollment>
+  <enrollment idStudent="AL134" idSubject="AS023">
+    <grade>2.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL134" idSubject="AS024">
+    <grade>5.71</grade>
+  </enrollment>
+  <enrollment idStudent="AL134" idSubject="AS025">
+    <grade>9.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL134" idSubject="AS026">
+    <grade>5.24</grade>
+  </enrollment>
+  <enrollment idStudent="AL134" idSubject="AS027">
+    <grade>6.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL134" idSubject="AS028">
+    <grade>6.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL134" idSubject="AS029">
+    <grade>4.34</grade>
+  </enrollment>
+  <enrollment idStudent="AL134" idSubject="AS030">
+    <grade>5.72</grade>
+  </enrollment>
+  <enrollment idStudent="AL139" idSubject="AS021">
+    <grade>2.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL139" idSubject="AS022">
+    <grade>9.68</grade>
+  </enrollment>
+  <enrollment idStudent="AL139" idSubject="AS023">
+    <grade>4.12</grade>
+  </enrollment>
+  <enrollment idStudent="AL139" idSubject="AS024">
+    <grade>9.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL139" idSubject="AS025">
+    <grade>1.74</grade>
+  </enrollment>
+  <enrollment idStudent="AL139" idSubject="AS026">
+    <grade>8.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL139" idSubject="AS027">
+    <grade>2.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL139" idSubject="AS028">
+    <grade>3.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL139" idSubject="AS029">
+    <grade>5.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL139" idSubject="AS030">
+    <grade>6.46</grade>
+  </enrollment>
+  <enrollment idStudent="AL145" idSubject="AS021">
+    <grade>7.93</grade>
+  </enrollment>
+  <enrollment idStudent="AL145" idSubject="AS022">
+    <grade>7.73</grade>
+  </enrollment>
+  <enrollment idStudent="AL145" idSubject="AS023">
+    <grade>9.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL145" idSubject="AS024">
+    <grade>3.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL145" idSubject="AS025">
+    <grade>5.14</grade>
+  </enrollment>
+  <enrollment idStudent="AL145" idSubject="AS026">
+    <grade>3.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL145" idSubject="AS027">
+    <grade>2.27</grade>
+  </enrollment>
+  <enrollment idStudent="AL145" idSubject="AS028">
+    <grade>8.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL145" idSubject="AS029">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL145" idSubject="AS030">
+    <grade>9.48</grade>
+  </enrollment>
+  <enrollment idStudent="AL146" idSubject="AS021">
+    <grade>1.12</grade>
+  </enrollment>
+  <enrollment idStudent="AL146" idSubject="AS022">
+    <grade>8.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL146" idSubject="AS023">
+    <grade>9.93</grade>
+  </enrollment>
+  <enrollment idStudent="AL146" idSubject="AS024">
+    <grade>3.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL146" idSubject="AS025">
+    <grade>7.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL146" idSubject="AS026">
+    <grade>4.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL146" idSubject="AS027">
+    <grade>7.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL146" idSubject="AS028">
+    <grade>1.37</grade>
+  </enrollment>
+  <enrollment idStudent="AL146" idSubject="AS029">
+    <grade>3.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL146" idSubject="AS030">
+    <grade>5.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL149" idSubject="AS021">
+    <grade>3.05</grade>
+  </enrollment>
+  <enrollment idStudent="AL149" idSubject="AS022">
+    <grade>4.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL149" idSubject="AS023">
+    <grade>6.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL149" idSubject="AS024">
+    <grade>9.53</grade>
+  </enrollment>
+  <enrollment idStudent="AL149" idSubject="AS025">
+    <grade>5.59</grade>
+  </enrollment>
+  <enrollment idStudent="AL149" idSubject="AS026">
+    <grade>1.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL149" idSubject="AS027">
+    <grade>5.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL149" idSubject="AS028">
+    <grade>5.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL149" idSubject="AS029">
+    <grade>6.79</grade>
+  </enrollment>
+  <enrollment idStudent="AL149" idSubject="AS030">
+    <grade>5.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL150" idSubject="AS021">
+    <grade>7.13</grade>
+  </enrollment>
+  <enrollment idStudent="AL150" idSubject="AS022">
+    <grade>2.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL150" idSubject="AS023">
+    <grade>2.18</grade>
+  </enrollment>
+  <enrollment idStudent="AL150" idSubject="AS024">
+    <grade>9.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL150" idSubject="AS025">
+    <grade>5.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL150" idSubject="AS026">
+    <grade>1.98</grade>
+  </enrollment>
+  <enrollment idStudent="AL150" idSubject="AS027">
+    <grade>4.18</grade>
+  </enrollment>
+  <enrollment idStudent="AL150" idSubject="AS028">
+    <grade>5.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL150" idSubject="AS029">
+    <grade>6.72</grade>
+  </enrollment>
+  <enrollment idStudent="AL150" idSubject="AS030">
+    <grade>2.83</grade>
+  </enrollment>
+  <enrollment idStudent="AL153" idSubject="AS021">
+    <grade>9.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL153" idSubject="AS022">
+    <grade>9.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL153" idSubject="AS023">
+    <grade>6.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL153" idSubject="AS024">
+    <grade>1.73</grade>
+  </enrollment>
+  <enrollment idStudent="AL153" idSubject="AS025">
+    <grade>7.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL153" idSubject="AS026">
+    <grade>7.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL153" idSubject="AS027">
+    <grade>5.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL153" idSubject="AS028">
+    <grade>5.53</grade>
+  </enrollment>
+  <enrollment idStudent="AL153" idSubject="AS029">
+    <grade>2.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL153" idSubject="AS030">
+    <grade>6.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL155" idSubject="AS021">
+    <grade>9.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL155" idSubject="AS022">
+    <grade>3.13</grade>
+  </enrollment>
+  <enrollment idStudent="AL155" idSubject="AS023">
+    <grade>6.86</grade>
+  </enrollment>
+  <enrollment idStudent="AL155" idSubject="AS024">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL155" idSubject="AS025">
+    <grade>9.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL155" idSubject="AS026">
+    <grade>2.79</grade>
+  </enrollment>
+  <enrollment idStudent="AL155" idSubject="AS027">
+    <grade>3.74</grade>
+  </enrollment>
+  <enrollment idStudent="AL155" idSubject="AS028">
+    <grade>9.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL155" idSubject="AS029">
+    <grade>4.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL155" idSubject="AS030">
+    <grade>2.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL157" idSubject="AS021">
+    <grade>7.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL157" idSubject="AS022">
+    <grade>5.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL157" idSubject="AS023">
+    <grade>8.04</grade>
+  </enrollment>
+  <enrollment idStudent="AL157" idSubject="AS024">
+    <grade>8.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL157" idSubject="AS025">
+    <grade>9.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL157" idSubject="AS026">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL157" idSubject="AS027">
+    <grade>2.73</grade>
+  </enrollment>
+  <enrollment idStudent="AL157" idSubject="AS028">
+    <grade>5.97</grade>
+  </enrollment>
+  <enrollment idStudent="AL157" idSubject="AS029">
+    <grade>6.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL157" idSubject="AS030">
+    <grade>5.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL162" idSubject="AS021">
+    <grade>2.79</grade>
+  </enrollment>
+  <enrollment idStudent="AL162" idSubject="AS022">
+    <grade>5.98</grade>
+  </enrollment>
+  <enrollment idStudent="AL162" idSubject="AS023">
+    <grade>7.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL162" idSubject="AS024">
+    <grade>4.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL162" idSubject="AS025">
+    <grade>3.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL162" idSubject="AS026">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL162" idSubject="AS027">
+    <grade>1.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL162" idSubject="AS028">
+    <grade>7.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL162" idSubject="AS029">
+    <grade>7.68</grade>
+  </enrollment>
+  <enrollment idStudent="AL162" idSubject="AS030">
+    <grade>5.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL175" idSubject="AS021">
+    <grade>1.72</grade>
+  </enrollment>
+  <enrollment idStudent="AL175" idSubject="AS022">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL175" idSubject="AS023">
+    <grade>8.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL175" idSubject="AS024">
+    <grade>5.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL175" idSubject="AS025">
+    <grade>5.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL175" idSubject="AS026">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL175" idSubject="AS027">
+    <grade>4.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL175" idSubject="AS028">
+    <grade>9.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL175" idSubject="AS029">
+    <grade>2.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL175" idSubject="AS030">
+    <grade>4.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL180" idSubject="AS021">
+    <grade>6.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL180" idSubject="AS022">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL180" idSubject="AS023">
+    <grade>5.44</grade>
+  </enrollment>
+  <enrollment idStudent="AL180" idSubject="AS024">
+    <grade>4.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL180" idSubject="AS025">
+    <grade>3.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL180" idSubject="AS026">
+    <grade>8.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL180" idSubject="AS027">
+    <grade>5.83</grade>
+  </enrollment>
+  <enrollment idStudent="AL180" idSubject="AS028">
+    <grade>9.46</grade>
+  </enrollment>
+  <enrollment idStudent="AL180" idSubject="AS029">
+    <grade>8.87</grade>
+  </enrollment>
+  <enrollment idStudent="AL180" idSubject="AS030">
+    <grade>2.12</grade>
+  </enrollment>
+  <enrollment idStudent="AL186" idSubject="AS021">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL186" idSubject="AS022">
+    <grade>5.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL186" idSubject="AS023">
+    <grade>8.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL186" idSubject="AS024">
+    <grade>2.89</grade>
+  </enrollment>
+  <enrollment idStudent="AL186" idSubject="AS025">
+    <grade>1.53</grade>
+  </enrollment>
+  <enrollment idStudent="AL186" idSubject="AS026">
+    <grade>4.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL186" idSubject="AS027">
+    <grade>4.29</grade>
+  </enrollment>
+  <enrollment idStudent="AL186" idSubject="AS028">
+    <grade>1.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL186" idSubject="AS029">
+    <grade>7.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL186" idSubject="AS030">
+    <grade>7.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL192" idSubject="AS021">
+    <grade>6.03</grade>
+  </enrollment>
+  <enrollment idStudent="AL192" idSubject="AS022">
+    <grade>8.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL192" idSubject="AS023">
+    <grade>6.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL192" idSubject="AS024">
+    <grade>4.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL192" idSubject="AS025">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL192" idSubject="AS026">
+    <grade>9.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL192" idSubject="AS027">
+    <grade>5.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL192" idSubject="AS028">
+    <grade>4.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL192" idSubject="AS029">
+    <grade>9.28</grade>
+  </enrollment>
+  <enrollment idStudent="AL192" idSubject="AS030">
+    <grade>9.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL196" idSubject="AS021">
+    <grade>1.97</grade>
+  </enrollment>
+  <enrollment idStudent="AL196" idSubject="AS022">
+    <grade>8.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL196" idSubject="AS023">
+    <grade>4.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL196" idSubject="AS024">
+    <grade>7.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL196" idSubject="AS025">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL196" idSubject="AS026">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL196" idSubject="AS027">
+    <grade>8.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL196" idSubject="AS028">
+    <grade>1.93</grade>
+  </enrollment>
+  <enrollment idStudent="AL196" idSubject="AS029">
+    <grade>9.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL196" idSubject="AS030">
+    <grade>1.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL002" idSubject="AS031">
+    <grade>8.69</grade>
+  </enrollment>
+  <enrollment idStudent="AL002" idSubject="AS032">
+    <grade>6.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL002" idSubject="AS033">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL002" idSubject="AS034">
+    <grade>6.58</grade>
+  </enrollment>
+  <enrollment idStudent="AL002" idSubject="AS035">
+    <grade>8.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL002" idSubject="AS080">
+    <grade>7.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL002" idSubject="AS067">
+    <grade>5.62</grade>
+  </enrollment>
+  <enrollment idStudent="AL002" idSubject="AS070">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL002" idSubject="AS053">
+    <grade>6.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL002" idSubject="AS078">
+    <grade>1.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL005" idSubject="AS031">
+    <grade>7.92</grade>
+  </enrollment>
+  <enrollment idStudent="AL005" idSubject="AS032">
+    <grade>1.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL005" idSubject="AS033">
+    <grade>8.27</grade>
+  </enrollment>
+  <enrollment idStudent="AL005" idSubject="AS034">
+    <grade>3.08</grade>
+  </enrollment>
+  <enrollment idStudent="AL005" idSubject="AS035">
+    <grade>1.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL005" idSubject="AS048">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL005" idSubject="AS051">
+    <grade>7.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL005" idSubject="AS038">
+    <grade>3.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL005" idSubject="AS083">
+    <grade>6.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL005" idSubject="AS058">
+    <grade>6.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL012" idSubject="AS031">
+    <grade>3.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL012" idSubject="AS032">
+    <grade>5.69</grade>
+  </enrollment>
+  <enrollment idStudent="AL012" idSubject="AS033">
+    <grade>8.33</grade>
+  </enrollment>
+  <enrollment idStudent="AL012" idSubject="AS034">
+    <grade>6.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL012" idSubject="AS035">
+    <grade>6.03</grade>
+  </enrollment>
+  <enrollment idStudent="AL012" idSubject="AS071">
+    <grade>1.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL012" idSubject="AS081">
+    <grade>3.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL012" idSubject="AS053">
+    <grade>3.53</grade>
+  </enrollment>
+  <enrollment idStudent="AL012" idSubject="AS048">
+    <grade>1.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL012" idSubject="AS041">
+    <grade>5.59</grade>
+  </enrollment>
+  <enrollment idStudent="AL013" idSubject="AS031">
+    <grade>6.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL013" idSubject="AS032">
+    <grade>7.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL013" idSubject="AS033">
+    <grade>5.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL013" idSubject="AS034">
+    <grade>1.89</grade>
+  </enrollment>
+  <enrollment idStudent="AL013" idSubject="AS035">
+    <grade>6.83</grade>
+  </enrollment>
+  <enrollment idStudent="AL013" idSubject="AS044">
+    <grade>2.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL013" idSubject="AS071">
+    <grade>2.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL013" idSubject="AS066">
+    <grade>1.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL013" idSubject="AS070">
+    <grade>7.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL013" idSubject="AS039">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL014" idSubject="AS031">
+    <grade>8.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL014" idSubject="AS032">
+    <grade>8.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL014" idSubject="AS033">
+    <grade>7.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL014" idSubject="AS034">
+    <grade>4.76</grade>
+  </enrollment>
+  <enrollment idStudent="AL014" idSubject="AS035">
+    <grade>5.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL014" idSubject="AS058">
+    <grade>4.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL014" idSubject="AS044">
+    <grade>8.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL014" idSubject="AS046">
+    <grade>7.62</grade>
+  </enrollment>
+  <enrollment idStudent="AL014" idSubject="AS037">
+    <grade>4.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL014" idSubject="AS046">
+    <grade>1.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL016" idSubject="AS031">
+    <grade>3.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL016" idSubject="AS032">
+    <grade>4.33</grade>
+  </enrollment>
+  <enrollment idStudent="AL016" idSubject="AS033">
+    <grade>1.89</grade>
+  </enrollment>
+  <enrollment idStudent="AL016" idSubject="AS034">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL016" idSubject="AS035">
+    <grade>1.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL016" idSubject="AS046">
+    <grade>1.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL016" idSubject="AS070">
+    <grade>4.79</grade>
+  </enrollment>
+  <enrollment idStudent="AL016" idSubject="AS039">
+    <grade>4.37</grade>
+  </enrollment>
+  <enrollment idStudent="AL016" idSubject="AS061">
+    <grade>4.49</grade>
+  </enrollment>
+  <enrollment idStudent="AL016" idSubject="AS059">
+    <grade>6.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL018" idSubject="AS031">
+    <grade>9.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL018" idSubject="AS032">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL018" idSubject="AS033">
+    <grade>1.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL018" idSubject="AS034">
+    <grade>4.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL018" idSubject="AS035">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL018" idSubject="AS068">
+    <grade>2.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL018" idSubject="AS043">
+    <grade>3.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL018" idSubject="AS083">
+    <grade>4.73</grade>
+  </enrollment>
+  <enrollment idStudent="AL018" idSubject="AS071">
+    <grade>3.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL018" idSubject="AS067">
+    <grade>4.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL021" idSubject="AS031">
+    <grade>9.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL021" idSubject="AS032">
+    <grade>5.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL021" idSubject="AS033">
+    <grade>6.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL021" idSubject="AS034">
+    <grade>5.69</grade>
+  </enrollment>
+  <enrollment idStudent="AL021" idSubject="AS035">
+    <grade>6.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL021" idSubject="AS083">
+    <grade>2.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL021" idSubject="AS041">
+    <grade>5.79</grade>
+  </enrollment>
+  <enrollment idStudent="AL021" idSubject="AS069">
+    <grade>5.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL021" idSubject="AS062">
+    <grade>2.69</grade>
+  </enrollment>
+  <enrollment idStudent="AL021" idSubject="AS067">
+    <grade>9.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL022" idSubject="AS031">
+    <grade>7.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL022" idSubject="AS032">
+    <grade>5.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL022" idSubject="AS033">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL022" idSubject="AS034">
+    <grade>9.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL022" idSubject="AS035">
+    <grade>1.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL022" idSubject="AS070">
+    <grade>3.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL022" idSubject="AS051">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL022" idSubject="AS067">
+    <grade>5.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL022" idSubject="AS038">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL022" idSubject="AS077">
+    <grade>3.62</grade>
+  </enrollment>
+  <enrollment idStudent="AL033" idSubject="AS031">
+    <grade>3.73</grade>
+  </enrollment>
+  <enrollment idStudent="AL033" idSubject="AS032">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL033" idSubject="AS033">
+    <grade>6.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL033" idSubject="AS034">
+    <grade>8.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL033" idSubject="AS035">
+    <grade>1.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL033" idSubject="AS080">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL033" idSubject="AS042">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL033" idSubject="AS043">
+    <grade>7.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL033" idSubject="AS071">
+    <grade>1.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL033" idSubject="AS064">
+    <grade>7.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL036" idSubject="AS031">
+    <grade>1.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL036" idSubject="AS032">
+    <grade>9.69</grade>
+  </enrollment>
+  <enrollment idStudent="AL036" idSubject="AS033">
+    <grade>6.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL036" idSubject="AS034">
+    <grade>4.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL036" idSubject="AS035">
+    <grade>8.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL036" idSubject="AS046">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL036" idSubject="AS044">
+    <grade>7.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL036" idSubject="AS047">
+    <grade>6.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL036" idSubject="AS047">
+    <grade>9.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL036" idSubject="AS061">
+    <grade>8.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL039" idSubject="AS031">
+    <grade>5.79</grade>
+  </enrollment>
+  <enrollment idStudent="AL039" idSubject="AS032">
+    <grade>1.97</grade>
+  </enrollment>
+  <enrollment idStudent="AL039" idSubject="AS033">
+    <grade>9.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL039" idSubject="AS034">
+    <grade>7.33</grade>
+  </enrollment>
+  <enrollment idStudent="AL039" idSubject="AS035">
+    <grade>5.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL039" idSubject="AS037">
+    <grade>6.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL039" idSubject="AS046">
+    <grade>5.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL039" idSubject="AS075">
+    <grade>2.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL039" idSubject="AS043">
+    <grade>7.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL039" idSubject="AS078">
+    <grade>2.48</grade>
+  </enrollment>
+  <enrollment idStudent="AL041" idSubject="AS031">
+    <grade>9.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL041" idSubject="AS032">
+    <grade>3.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL041" idSubject="AS033">
+    <grade>9.26</grade>
+  </enrollment>
+  <enrollment idStudent="AL041" idSubject="AS034">
+    <grade>9.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL041" idSubject="AS035">
+    <grade>1.76</grade>
+  </enrollment>
+  <enrollment idStudent="AL041" idSubject="AS047">
+    <grade>3.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL041" idSubject="AS043">
+    <grade>8.76</grade>
+  </enrollment>
+  <enrollment idStudent="AL041" idSubject="AS078">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL041" idSubject="AS051">
+    <grade>7.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL041" idSubject="AS040">
+    <grade>3.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL042" idSubject="AS031">
+    <grade>5.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL042" idSubject="AS032">
+    <grade>7.08</grade>
+  </enrollment>
+  <enrollment idStudent="AL042" idSubject="AS033">
+    <grade>3.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL042" idSubject="AS034">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL042" idSubject="AS035">
+    <grade>2.72</grade>
+  </enrollment>
+  <enrollment idStudent="AL042" idSubject="AS053">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL042" idSubject="AS074">
+    <grade>1.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL042" idSubject="AS044">
+    <grade>8.14</grade>
+  </enrollment>
+  <enrollment idStudent="AL042" idSubject="AS068">
+    <grade>9.86</grade>
+  </enrollment>
+  <enrollment idStudent="AL042" idSubject="AS067">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL046" idSubject="AS031">
+    <grade>2.59</grade>
+  </enrollment>
+  <enrollment idStudent="AL046" idSubject="AS032">
+    <grade>8.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL046" idSubject="AS033">
+    <grade>7.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL046" idSubject="AS034">
+    <grade>1.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL046" idSubject="AS035">
+    <grade>4.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL046" idSubject="AS069">
+    <grade>8.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL046" idSubject="AS066">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL046" idSubject="AS048">
+    <grade>1.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL046" idSubject="AS076">
+    <grade>5.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL046" idSubject="AS047">
+    <grade>7.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL049" idSubject="AS031">
+    <grade>4.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL049" idSubject="AS032">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL049" idSubject="AS033">
+    <grade>1.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL049" idSubject="AS034">
+    <grade>6.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL049" idSubject="AS035">
+    <grade>2.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL049" idSubject="AS080">
+    <grade>9.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL049" idSubject="AS047">
+    <grade>9.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL049" idSubject="AS069">
+    <grade>6.48</grade>
+  </enrollment>
+  <enrollment idStudent="AL049" idSubject="AS078">
+    <grade>1.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL049" idSubject="AS044">
+    <grade>9.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL060" idSubject="AS031">
+    <grade>9.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL060" idSubject="AS032">
+    <grade>6.28</grade>
+  </enrollment>
+  <enrollment idStudent="AL060" idSubject="AS033">
+    <grade>5.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL060" idSubject="AS034">
+    <grade>4.44</grade>
+  </enrollment>
+  <enrollment idStudent="AL060" idSubject="AS035">
+    <grade>1.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL060" idSubject="AS039">
+    <grade>7.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL060" idSubject="AS045">
+    <grade>8.04</grade>
+  </enrollment>
+  <enrollment idStudent="AL060" idSubject="AS074">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL060" idSubject="AS051">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL060" idSubject="AS081">
+    <grade>2.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL065" idSubject="AS031">
+    <grade>6.74</grade>
+  </enrollment>
+  <enrollment idStudent="AL065" idSubject="AS032">
+    <grade>6.24</grade>
+  </enrollment>
+  <enrollment idStudent="AL065" idSubject="AS033">
+    <grade>7.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL065" idSubject="AS034">
+    <grade>1.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL065" idSubject="AS035">
+    <grade>7.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL065" idSubject="AS044">
+    <grade>7.12</grade>
+  </enrollment>
+  <enrollment idStudent="AL065" idSubject="AS064">
+    <grade>6.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL065" idSubject="AS053">
+    <grade>5.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL065" idSubject="AS037">
+    <grade>9.08</grade>
+  </enrollment>
+  <enrollment idStudent="AL065" idSubject="AS047">
+    <grade>6.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL067" idSubject="AS031">
+    <grade>8.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL067" idSubject="AS032">
+    <grade>9.86</grade>
+  </enrollment>
+  <enrollment idStudent="AL067" idSubject="AS033">
+    <grade>4.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL067" idSubject="AS034">
+    <grade>6.92</grade>
+  </enrollment>
+  <enrollment idStudent="AL067" idSubject="AS035">
+    <grade>6.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL067" idSubject="AS074">
+    <grade>4.28</grade>
+  </enrollment>
+  <enrollment idStudent="AL067" idSubject="AS064">
+    <grade>2.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL067" idSubject="AS080">
+    <grade>8.14</grade>
+  </enrollment>
+  <enrollment idStudent="AL067" idSubject="AS047">
+    <grade>4.98</grade>
+  </enrollment>
+  <enrollment idStudent="AL067" idSubject="AS083">
+    <grade>4.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL068" idSubject="AS031">
+    <grade>5.89</grade>
+  </enrollment>
+  <enrollment idStudent="AL068" idSubject="AS032">
+    <grade>5.28</grade>
+  </enrollment>
+  <enrollment idStudent="AL068" idSubject="AS033">
+    <grade>3.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL068" idSubject="AS034">
+    <grade>7.04</grade>
+  </enrollment>
+  <enrollment idStudent="AL068" idSubject="AS035">
+    <grade>7.68</grade>
+  </enrollment>
+  <enrollment idStudent="AL068" idSubject="AS065">
+    <grade>8.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL068" idSubject="AS067">
+    <grade>1.03</grade>
+  </enrollment>
+  <enrollment idStudent="AL068" idSubject="AS057">
+    <grade>5.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL068" idSubject="AS068">
+    <grade>9.01</grade>
+  </enrollment>
+  <enrollment idStudent="AL068" idSubject="AS044">
+    <grade>4.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL074" idSubject="AS031">
+    <grade>9.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL074" idSubject="AS032">
+    <grade>1.68</grade>
+  </enrollment>
+  <enrollment idStudent="AL074" idSubject="AS033">
+    <grade>1.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL074" idSubject="AS034">
+    <grade>7.66</grade>
+  </enrollment>
+  <enrollment idStudent="AL074" idSubject="AS035">
+    <grade>7.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL074" idSubject="AS051">
+    <grade>1.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL074" idSubject="AS077">
+    <grade>3.58</grade>
+  </enrollment>
+  <enrollment idStudent="AL074" idSubject="AS042">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL074" idSubject="AS042">
+    <grade>7.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL074" idSubject="AS043">
+    <grade>8.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL077" idSubject="AS031">
+    <grade>6.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL077" idSubject="AS032">
+    <grade>4.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL077" idSubject="AS033">
+    <grade>3.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL077" idSubject="AS034">
+    <grade>8.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL077" idSubject="AS035">
+    <grade>7.46</grade>
+  </enrollment>
+  <enrollment idStudent="AL077" idSubject="AS075">
+    <grade>5.56</grade>
+  </enrollment>
+  <enrollment idStudent="AL077" idSubject="AS058">
+    <grade>4.89</grade>
+  </enrollment>
+  <enrollment idStudent="AL077" idSubject="AS062">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL077" idSubject="AS037">
+    <grade>4.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL077" idSubject="AS038">
+    <grade>8.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL086" idSubject="AS031">
+    <grade>1.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL086" idSubject="AS032">
+    <grade>9.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL086" idSubject="AS033">
+    <grade>2.14</grade>
+  </enrollment>
+  <enrollment idStudent="AL086" idSubject="AS034">
+    <grade>1.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL086" idSubject="AS035">
+    <grade>7.44</grade>
+  </enrollment>
+  <enrollment idStudent="AL086" idSubject="AS043">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL086" idSubject="AS070">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL086" idSubject="AS064">
+    <grade>6.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL086" idSubject="AS068">
+    <grade>7.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL086" idSubject="AS071">
+    <grade>7.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL087" idSubject="AS083">
+    <grade>4.46</grade>
+  </enrollment>
+  <enrollment idStudent="AL087" idSubject="AS070">
+    <grade>4.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL087" idSubject="AS066">
+    <grade>4.76</grade>
+  </enrollment>
+  <enrollment idStudent="AL087" idSubject="AS051">
+    <grade>1.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL087" idSubject="AS057">
+    <grade>8.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL087" idSubject="AS064">
+    <grade>1.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL087" idSubject="AS059">
+    <grade>2.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL087" idSubject="AS077">
+    <grade>2.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL087" idSubject="AS064">
+    <grade>2.92</grade>
+  </enrollment>
+  <enrollment idStudent="AL087" idSubject="AS071">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL088" idSubject="AS031">
+    <grade>9.98</grade>
+  </enrollment>
+  <enrollment idStudent="AL088" idSubject="AS032">
+    <grade>9.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL088" idSubject="AS033">
+    <grade>1.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL088" idSubject="AS034">
+    <grade>6.87</grade>
+  </enrollment>
+  <enrollment idStudent="AL088" idSubject="AS035">
+    <grade>9.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL088" idSubject="AS061">
+    <grade>4.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL088" idSubject="AS064">
+    <grade>6.87</grade>
+  </enrollment>
+  <enrollment idStudent="AL088" idSubject="AS078">
+    <grade>2.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL088" idSubject="AS048">
+    <grade>6.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL088" idSubject="AS067">
+    <grade>2.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL089" idSubject="AS031">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL089" idSubject="AS032">
+    <grade>7.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL089" idSubject="AS033">
+    <grade>9.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL089" idSubject="AS034">
+    <grade>9.13</grade>
+  </enrollment>
+  <enrollment idStudent="AL089" idSubject="AS035">
+    <grade>9.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL089" idSubject="AS083">
+    <grade>3.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL089" idSubject="AS083">
+    <grade>5.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL089" idSubject="AS039">
+    <grade>7.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL089" idSubject="AS039">
+    <grade>8.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL089" idSubject="AS076">
+    <grade>7.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL094" idSubject="AS031">
+    <grade>4.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL094" idSubject="AS032">
+    <grade>2.29</grade>
+  </enrollment>
+  <enrollment idStudent="AL094" idSubject="AS033">
+    <grade>3.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL094" idSubject="AS034">
+    <grade>3.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL094" idSubject="AS035">
+    <grade>7.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL094" idSubject="AS069">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL094" idSubject="AS040">
+    <grade>6.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL094" idSubject="AS059">
+    <grade>2.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL094" idSubject="AS061">
+    <grade>6.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL094" idSubject="AS080">
+    <grade>8.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL107" idSubject="AS031">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL107" idSubject="AS032">
+    <grade>6.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL107" idSubject="AS033">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL107" idSubject="AS034">
+    <grade>1.27</grade>
+  </enrollment>
+  <enrollment idStudent="AL107" idSubject="AS035">
+    <grade>5.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL107" idSubject="AS051">
+    <grade>5.13</grade>
+  </enrollment>
+  <enrollment idStudent="AL107" idSubject="AS076">
+    <grade>3.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL107" idSubject="AS067">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL107" idSubject="AS057">
+    <grade>3.79</grade>
+  </enrollment>
+  <enrollment idStudent="AL107" idSubject="AS058">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL114" idSubject="AS031">
+    <grade>9.19</grade>
+  </enrollment>
+  <enrollment idStudent="AL114" idSubject="AS032">
+    <grade>5.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL114" idSubject="AS033">
+    <grade>1.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL114" idSubject="AS034">
+    <grade>4.24</grade>
+  </enrollment>
+  <enrollment idStudent="AL114" idSubject="AS035">
+    <grade>3.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL114" idSubject="AS066">
+    <grade>4.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL114" idSubject="AS065">
+    <grade>8.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL114" idSubject="AS042">
+    <grade>2.46</grade>
+  </enrollment>
+  <enrollment idStudent="AL114" idSubject="AS062">
+    <grade>4.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL114" idSubject="AS037">
+    <grade>4.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL115" idSubject="AS031">
+    <grade>8.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL115" idSubject="AS032">
+    <grade>4.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL115" idSubject="AS033">
+    <grade>9.92</grade>
+  </enrollment>
+  <enrollment idStudent="AL115" idSubject="AS034">
+    <grade>2.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL115" idSubject="AS035">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL115" idSubject="AS042">
+    <grade>3.69</grade>
+  </enrollment>
+  <enrollment idStudent="AL115" idSubject="AS065">
+    <grade>9.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL115" idSubject="AS074">
+    <grade>5.13</grade>
+  </enrollment>
+  <enrollment idStudent="AL115" idSubject="AS080">
+    <grade>6.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL115" idSubject="AS039">
+    <grade>3.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL117" idSubject="AS031">
+    <grade>4.98</grade>
+  </enrollment>
+  <enrollment idStudent="AL117" idSubject="AS032">
+    <grade>1.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL117" idSubject="AS033">
+    <grade>8.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL117" idSubject="AS034">
+    <grade>1.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL117" idSubject="AS035">
+    <grade>1.14</grade>
+  </enrollment>
+  <enrollment idStudent="AL117" idSubject="AS044">
+    <grade>4.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL117" idSubject="AS041">
+    <grade>5.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL117" idSubject="AS075">
+    <grade>9.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL117" idSubject="AS077">
+    <grade>1.24</grade>
+  </enrollment>
+  <enrollment idStudent="AL117" idSubject="AS065">
+    <grade>9.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL121" idSubject="AS031">
+    <grade>1.48</grade>
+  </enrollment>
+  <enrollment idStudent="AL121" idSubject="AS032">
+    <grade>6.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL121" idSubject="AS033">
+    <grade>8.86</grade>
+  </enrollment>
+  <enrollment idStudent="AL121" idSubject="AS034">
+    <grade>2.62</grade>
+  </enrollment>
+  <enrollment idStudent="AL121" idSubject="AS035">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL121" idSubject="AS045">
+    <grade>8.27</grade>
+  </enrollment>
+  <enrollment idStudent="AL121" idSubject="AS071">
+    <grade>7.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL121" idSubject="AS061">
+    <grade>8.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL121" idSubject="AS041">
+    <grade>5.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL121" idSubject="AS075">
+    <grade>2.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL128" idSubject="AS031">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL128" idSubject="AS032">
+    <grade>3.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL128" idSubject="AS033">
+    <grade>7.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL128" idSubject="AS034">
+    <grade>2.34</grade>
+  </enrollment>
+  <enrollment idStudent="AL128" idSubject="AS035">
+    <grade>7.14</grade>
+  </enrollment>
+  <enrollment idStudent="AL128" idSubject="AS039">
+    <grade>4.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL128" idSubject="AS074">
+    <grade>3.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL128" idSubject="AS078">
+    <grade>5.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL128" idSubject="AS048">
+    <grade>5.13</grade>
+  </enrollment>
+  <enrollment idStudent="AL128" idSubject="AS077">
+    <grade>2.44</grade>
+  </enrollment>
+  <enrollment idStudent="AL136" idSubject="AS031">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL136" idSubject="AS032">
+    <grade>9.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL136" idSubject="AS033">
+    <grade>7.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL136" idSubject="AS034">
+    <grade>4.33</grade>
+  </enrollment>
+  <enrollment idStudent="AL136" idSubject="AS035">
+    <grade>8.34</grade>
+  </enrollment>
+  <enrollment idStudent="AL136" idSubject="AS059">
+    <grade>4.19</grade>
+  </enrollment>
+  <enrollment idStudent="AL136" idSubject="AS051">
+    <grade>6.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL136" idSubject="AS045">
+    <grade>9.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL136" idSubject="AS081">
+    <grade>7.92</grade>
+  </enrollment>
+  <enrollment idStudent="AL136" idSubject="AS057">
+    <grade>4.59</grade>
+  </enrollment>
+  <enrollment idStudent="AL141" idSubject="AS031">
+    <grade>9.93</grade>
+  </enrollment>
+  <enrollment idStudent="AL141" idSubject="AS032">
+    <grade>2.69</grade>
+  </enrollment>
+  <enrollment idStudent="AL141" idSubject="AS033">
+    <grade>5.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL141" idSubject="AS034">
+    <grade>4.34</grade>
+  </enrollment>
+  <enrollment idStudent="AL141" idSubject="AS035">
+    <grade>1.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL141" idSubject="AS065">
+    <grade>7.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL141" idSubject="AS051">
+    <grade>9.49</grade>
+  </enrollment>
+  <enrollment idStudent="AL141" idSubject="AS068">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL141" idSubject="AS042">
+    <grade>5.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL141" idSubject="AS048">
+    <grade>4.12</grade>
+  </enrollment>
+  <enrollment idStudent="AL156" idSubject="AS031">
+    <grade>3.74</grade>
+  </enrollment>
+  <enrollment idStudent="AL156" idSubject="AS032">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL156" idSubject="AS033">
+    <grade>5.03</grade>
+  </enrollment>
+  <enrollment idStudent="AL156" idSubject="AS034">
+    <grade>9.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL156" idSubject="AS035">
+    <grade>4.72</grade>
+  </enrollment>
+  <enrollment idStudent="AL156" idSubject="AS042">
+    <grade>4.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL156" idSubject="AS065">
+    <grade>9.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL156" idSubject="AS039">
+    <grade>5.82</grade>
+  </enrollment>
+  <enrollment idStudent="AL156" idSubject="AS078">
+    <grade>5.66</grade>
+  </enrollment>
+  <enrollment idStudent="AL156" idSubject="AS053">
+    <grade>1.05</grade>
+  </enrollment>
+  <enrollment idStudent="AL163" idSubject="AS031">
+    <grade>3.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL163" idSubject="AS032">
+    <grade>3.87</grade>
+  </enrollment>
+  <enrollment idStudent="AL163" idSubject="AS033">
+    <grade>8.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL163" idSubject="AS034">
+    <grade>2.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL163" idSubject="AS035">
+    <grade>1.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL163" idSubject="AS048">
+    <grade>9.49</grade>
+  </enrollment>
+  <enrollment idStudent="AL163" idSubject="AS071">
+    <grade>8.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL163" idSubject="AS047">
+    <grade>3.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL163" idSubject="AS066">
+    <grade>1.59</grade>
+  </enrollment>
+  <enrollment idStudent="AL163" idSubject="AS064">
+    <grade>7.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL168" idSubject="AS031">
+    <grade>7.27</grade>
+  </enrollment>
+  <enrollment idStudent="AL168" idSubject="AS032">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL168" idSubject="AS033">
+    <grade>9.34</grade>
+  </enrollment>
+  <enrollment idStudent="AL168" idSubject="AS034">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL168" idSubject="AS035">
+    <grade>4.62</grade>
+  </enrollment>
+  <enrollment idStudent="AL168" idSubject="AS044">
+    <grade>3.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL168" idSubject="AS039">
+    <grade>8.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL168" idSubject="AS083">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL168" idSubject="AS044">
+    <grade>4.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL168" idSubject="AS076">
+    <grade>7.87</grade>
+  </enrollment>
+  <enrollment idStudent="AL171" idSubject="AS031">
+    <grade>1.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL171" idSubject="AS032">
+    <grade>2.68</grade>
+  </enrollment>
+  <enrollment idStudent="AL171" idSubject="AS033">
+    <grade>2.72</grade>
+  </enrollment>
+  <enrollment idStudent="AL171" idSubject="AS034">
+    <grade>6.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL171" idSubject="AS035">
+    <grade>8.69</grade>
+  </enrollment>
+  <enrollment idStudent="AL171" idSubject="AS078">
+    <grade>5.24</grade>
+  </enrollment>
+  <enrollment idStudent="AL171" idSubject="AS059">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL171" idSubject="AS061">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL171" idSubject="AS037">
+    <grade>2.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL171" idSubject="AS062">
+    <grade>9.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL172" idSubject="AS031">
+    <grade>9.46</grade>
+  </enrollment>
+  <enrollment idStudent="AL172" idSubject="AS032">
+    <grade>3.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL172" idSubject="AS033">
+    <grade>9.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL172" idSubject="AS034">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL172" idSubject="AS035">
+    <grade>1.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL172" idSubject="AS062">
+    <grade>1.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL172" idSubject="AS046">
+    <grade>2.27</grade>
+  </enrollment>
+  <enrollment idStudent="AL172" idSubject="AS066">
+    <grade>2.86</grade>
+  </enrollment>
+  <enrollment idStudent="AL172" idSubject="AS081">
+    <grade>9.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL172" idSubject="AS058">
+    <grade>7.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL179" idSubject="AS031">
+    <grade>2.37</grade>
+  </enrollment>
+  <enrollment idStudent="AL179" idSubject="AS032">
+    <grade>1.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL179" idSubject="AS033">
+    <grade>4.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL179" idSubject="AS034">
+    <grade>2.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL179" idSubject="AS035">
+    <grade>3.39</grade>
+  </enrollment>
+  <enrollment idStudent="AL179" idSubject="AS067">
+    <grade>5.33</grade>
+  </enrollment>
+  <enrollment idStudent="AL179" idSubject="AS046">
+    <grade>4.01</grade>
+  </enrollment>
+  <enrollment idStudent="AL179" idSubject="AS045">
+    <grade>6.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL179" idSubject="AS042">
+    <grade>8.58</grade>
+  </enrollment>
+  <enrollment idStudent="AL179" idSubject="AS042">
+    <grade>6.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL183" idSubject="AS031">
+    <grade>3.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL183" idSubject="AS032">
+    <grade>1.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL183" idSubject="AS033">
+    <grade>1.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL183" idSubject="AS034">
+    <grade>4.87</grade>
+  </enrollment>
+  <enrollment idStudent="AL183" idSubject="AS035">
+    <grade>8.87</grade>
+  </enrollment>
+  <enrollment idStudent="AL183" idSubject="AS074">
+    <grade>4.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL183" idSubject="AS074">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL183" idSubject="AS071">
+    <grade>7.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL183" idSubject="AS042">
+    <grade>1.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL183" idSubject="AS047">
+    <grade>4.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL190" idSubject="AS031">
+    <grade>7.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL190" idSubject="AS032">
+    <grade>1.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL190" idSubject="AS033">
+    <grade>4.62</grade>
+  </enrollment>
+  <enrollment idStudent="AL190" idSubject="AS034">
+    <grade>1.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL190" idSubject="AS035">
+    <grade>9.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL190" idSubject="AS068">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL190" idSubject="AS046">
+    <grade>7.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL190" idSubject="AS081">
+    <grade>7.08</grade>
+  </enrollment>
+  <enrollment idStudent="AL190" idSubject="AS037">
+    <grade>9.73</grade>
+  </enrollment>
+  <enrollment idStudent="AL190" idSubject="AS062">
+    <grade>4.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL001" idSubject="AS084">
+    <grade>2.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL001" idSubject="AS085">
+    <grade>7.37</grade>
+  </enrollment>
+  <enrollment idStudent="AL001" idSubject="AS086">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL001" idSubject="AS087">
+    <grade>4.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL001" idSubject="AS088">
+    <grade>5.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL001" idSubject="AS089">
+    <grade>5.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL001" idSubject="AS090">
+    <grade>4.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL001" idSubject="AS091">
+    <grade>8.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL001" idSubject="AS092">
+    <grade>4.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL001" idSubject="AS093">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL006" idSubject="AS084">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL006" idSubject="AS085">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL006" idSubject="AS086">
+    <grade>2.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL006" idSubject="AS087">
+    <grade>7.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL006" idSubject="AS088">
+    <grade>2.37</grade>
+  </enrollment>
+  <enrollment idStudent="AL006" idSubject="AS089">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL006" idSubject="AS090">
+    <grade>4.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL006" idSubject="AS091">
+    <grade>8.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL006" idSubject="AS092">
+    <grade>6.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL006" idSubject="AS093">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL015" idSubject="AS084">
+    <grade>2.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL015" idSubject="AS085">
+    <grade>9.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL015" idSubject="AS086">
+    <grade>1.87</grade>
+  </enrollment>
+  <enrollment idStudent="AL015" idSubject="AS087">
+    <grade>7.72</grade>
+  </enrollment>
+  <enrollment idStudent="AL015" idSubject="AS088">
+    <grade>6.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL015" idSubject="AS089">
+    <grade>6.71</grade>
+  </enrollment>
+  <enrollment idStudent="AL015" idSubject="AS090">
+    <grade>6.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL015" idSubject="AS091">
+    <grade>8.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL015" idSubject="AS092">
+    <grade>5.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL015" idSubject="AS093">
+    <grade>9.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL023" idSubject="AS084">
+    <grade>3.56</grade>
+  </enrollment>
+  <enrollment idStudent="AL023" idSubject="AS085">
+    <grade>6.19</grade>
+  </enrollment>
+  <enrollment idStudent="AL023" idSubject="AS086">
+    <grade>2.86</grade>
+  </enrollment>
+  <enrollment idStudent="AL023" idSubject="AS087">
+    <grade>6.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL023" idSubject="AS088">
+    <grade>9.98</grade>
+  </enrollment>
+  <enrollment idStudent="AL023" idSubject="AS089">
+    <grade>1.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL023" idSubject="AS090">
+    <grade>6.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL023" idSubject="AS091">
+    <grade>6.27</grade>
+  </enrollment>
+  <enrollment idStudent="AL023" idSubject="AS092">
+    <grade>6.01</grade>
+  </enrollment>
+  <enrollment idStudent="AL023" idSubject="AS093">
+    <grade>1.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL024" idSubject="AS084">
+    <grade>6.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL024" idSubject="AS085">
+    <grade>7.59</grade>
+  </enrollment>
+  <enrollment idStudent="AL024" idSubject="AS086">
+    <grade>1.12</grade>
+  </enrollment>
+  <enrollment idStudent="AL024" idSubject="AS087">
+    <grade>5.08</grade>
+  </enrollment>
+  <enrollment idStudent="AL024" idSubject="AS088">
+    <grade>9.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL024" idSubject="AS089">
+    <grade>3.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL024" idSubject="AS090">
+    <grade>2.69</grade>
+  </enrollment>
+  <enrollment idStudent="AL024" idSubject="AS091">
+    <grade>5.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL024" idSubject="AS092">
+    <grade>3.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL024" idSubject="AS093">
+    <grade>5.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL035" idSubject="AS084">
+    <grade>1.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL035" idSubject="AS085">
+    <grade>6.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL035" idSubject="AS086">
+    <grade>5.37</grade>
+  </enrollment>
+  <enrollment idStudent="AL035" idSubject="AS087">
+    <grade>4.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL035" idSubject="AS088">
+    <grade>6.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL035" idSubject="AS089">
+    <grade>6.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL035" idSubject="AS090">
+    <grade>1.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL035" idSubject="AS091">
+    <grade>5.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL035" idSubject="AS092">
+    <grade>3.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL035" idSubject="AS093">
+    <grade>1.46</grade>
+  </enrollment>
+  <enrollment idStudent="AL037" idSubject="AS084">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL037" idSubject="AS085">
+    <grade>1.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL037" idSubject="AS086">
+    <grade>7.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL037" idSubject="AS087">
+    <grade>2.56</grade>
+  </enrollment>
+  <enrollment idStudent="AL037" idSubject="AS088">
+    <grade>2.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL037" idSubject="AS089">
+    <grade>3.58</grade>
+  </enrollment>
+  <enrollment idStudent="AL037" idSubject="AS090">
+    <grade>4.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL037" idSubject="AS091">
+    <grade>4.05</grade>
+  </enrollment>
+  <enrollment idStudent="AL037" idSubject="AS092">
+    <grade>5.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL037" idSubject="AS093">
+    <grade>5.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL040" idSubject="AS084">
+    <grade>8.68</grade>
+  </enrollment>
+  <enrollment idStudent="AL040" idSubject="AS085">
+    <grade>6.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL040" idSubject="AS086">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL040" idSubject="AS087">
+    <grade>9.23</grade>
+  </enrollment>
+  <enrollment idStudent="AL040" idSubject="AS088">
+    <grade>3.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL040" idSubject="AS089">
+    <grade>3.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL040" idSubject="AS090">
+    <grade>8.03</grade>
+  </enrollment>
+  <enrollment idStudent="AL040" idSubject="AS091">
+    <grade>7.01</grade>
+  </enrollment>
+  <enrollment idStudent="AL040" idSubject="AS092">
+    <grade>8.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL040" idSubject="AS093">
+    <grade>9.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL063" idSubject="AS084">
+    <grade>5.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL063" idSubject="AS085">
+    <grade>4.97</grade>
+  </enrollment>
+  <enrollment idStudent="AL063" idSubject="AS086">
+    <grade>7.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL063" idSubject="AS087">
+    <grade>8.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL063" idSubject="AS088">
+    <grade>4.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL063" idSubject="AS089">
+    <grade>1.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL063" idSubject="AS090">
+    <grade>3.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL063" idSubject="AS091">
+    <grade>1.56</grade>
+  </enrollment>
+  <enrollment idStudent="AL063" idSubject="AS092">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL063" idSubject="AS093">
+    <grade>9.33</grade>
+  </enrollment>
+  <enrollment idStudent="AL075" idSubject="AS084">
+    <grade>1.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL075" idSubject="AS085">
+    <grade>8.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL075" idSubject="AS086">
+    <grade>2.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL075" idSubject="AS087">
+    <grade>5.73</grade>
+  </enrollment>
+  <enrollment idStudent="AL075" idSubject="AS088">
+    <grade>5.73</grade>
+  </enrollment>
+  <enrollment idStudent="AL075" idSubject="AS089">
+    <grade>7.97</grade>
+  </enrollment>
+  <enrollment idStudent="AL075" idSubject="AS090">
+    <grade>7.86</grade>
+  </enrollment>
+  <enrollment idStudent="AL075" idSubject="AS091">
+    <grade>1.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL075" idSubject="AS092">
+    <grade>9.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL075" idSubject="AS093">
+    <grade>9.33</grade>
+  </enrollment>
+  <enrollment idStudent="AL084" idSubject="AS084">
+    <grade>2.97</grade>
+  </enrollment>
+  <enrollment idStudent="AL084" idSubject="AS085">
+    <grade>4.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL084" idSubject="AS086">
+    <grade>1.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL084" idSubject="AS087">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL084" idSubject="AS088">
+    <grade>1.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL084" idSubject="AS089">
+    <grade>4.71</grade>
+  </enrollment>
+  <enrollment idStudent="AL084" idSubject="AS090">
+    <grade>6.37</grade>
+  </enrollment>
+  <enrollment idStudent="AL084" idSubject="AS091">
+    <grade>2.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL084" idSubject="AS092">
+    <grade>5.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL084" idSubject="AS093">
+    <grade>5.13</grade>
+  </enrollment>
+  <enrollment idStudent="AL091" idSubject="AS084">
+    <grade>1.72</grade>
+  </enrollment>
+  <enrollment idStudent="AL091" idSubject="AS085">
+    <grade>6.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL091" idSubject="AS086">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL091" idSubject="AS087">
+    <grade>5.62</grade>
+  </enrollment>
+  <enrollment idStudent="AL091" idSubject="AS088">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL091" idSubject="AS089">
+    <grade>3.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL091" idSubject="AS090">
+    <grade>2.76</grade>
+  </enrollment>
+  <enrollment idStudent="AL091" idSubject="AS091">
+    <grade>9.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL091" idSubject="AS092">
+    <grade>7.12</grade>
+  </enrollment>
+  <enrollment idStudent="AL091" idSubject="AS093">
+    <grade>5.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL093" idSubject="AS084">
+    <grade>5.93</grade>
+  </enrollment>
+  <enrollment idStudent="AL093" idSubject="AS085">
+    <grade>5.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL093" idSubject="AS086">
+    <grade>7.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL093" idSubject="AS087">
+    <grade>8.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL093" idSubject="AS088">
+    <grade>9.48</grade>
+  </enrollment>
+  <enrollment idStudent="AL093" idSubject="AS089">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL093" idSubject="AS090">
+    <grade>9.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL093" idSubject="AS091">
+    <grade>5.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL093" idSubject="AS092">
+    <grade>4.99</grade>
+  </enrollment>
+  <enrollment idStudent="AL093" idSubject="AS093">
+    <grade>4.71</grade>
+  </enrollment>
+  <enrollment idStudent="AL109" idSubject="AS084">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL109" idSubject="AS085">
+    <grade>1.62</grade>
+  </enrollment>
+  <enrollment idStudent="AL109" idSubject="AS086">
+    <grade>6.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL109" idSubject="AS087">
+    <grade>5.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL109" idSubject="AS088">
+    <grade>2.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL109" idSubject="AS089">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL109" idSubject="AS090">
+    <grade>4.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL109" idSubject="AS091">
+    <grade>8.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL109" idSubject="AS092">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL109" idSubject="AS093">
+    <grade>3.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL116" idSubject="AS084">
+    <grade>2.93</grade>
+  </enrollment>
+  <enrollment idStudent="AL116" idSubject="AS085">
+    <grade>5.66</grade>
+  </enrollment>
+  <enrollment idStudent="AL116" idSubject="AS086">
+    <grade>2.97</grade>
+  </enrollment>
+  <enrollment idStudent="AL116" idSubject="AS087">
+    <grade>2.59</grade>
+  </enrollment>
+  <enrollment idStudent="AL116" idSubject="AS088">
+    <grade>4.24</grade>
+  </enrollment>
+  <enrollment idStudent="AL116" idSubject="AS089">
+    <grade>2.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL116" idSubject="AS090">
+    <grade>1.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL116" idSubject="AS091">
+    <grade>6.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL116" idSubject="AS092">
+    <grade>9.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL116" idSubject="AS093">
+    <grade>9.61</grade>
+  </enrollment>
+  <enrollment idStudent="AL120" idSubject="AS084">
+    <grade>8.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL120" idSubject="AS085">
+    <grade>1.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL120" idSubject="AS086">
+    <grade>4.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL120" idSubject="AS087">
+    <grade>9.83</grade>
+  </enrollment>
+  <enrollment idStudent="AL120" idSubject="AS088">
+    <grade>1.09</grade>
+  </enrollment>
+  <enrollment idStudent="AL120" idSubject="AS089">
+    <grade>5.89</grade>
+  </enrollment>
+  <enrollment idStudent="AL120" idSubject="AS090">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL120" idSubject="AS091">
+    <grade>9.79</grade>
+  </enrollment>
+  <enrollment idStudent="AL120" idSubject="AS092">
+    <grade>6.34</grade>
+  </enrollment>
+  <enrollment idStudent="AL120" idSubject="AS093">
+    <grade>9.05</grade>
+  </enrollment>
+  <enrollment idStudent="AL129" idSubject="AS084">
+    <grade>2.14</grade>
+  </enrollment>
+  <enrollment idStudent="AL129" idSubject="AS085">
+    <grade>1.04</grade>
+  </enrollment>
+  <enrollment idStudent="AL129" idSubject="AS086">
+    <grade>7.04</grade>
+  </enrollment>
+  <enrollment idStudent="AL129" idSubject="AS087">
+    <grade>9.71</grade>
+  </enrollment>
+  <enrollment idStudent="AL129" idSubject="AS088">
+    <grade>3.33</grade>
+  </enrollment>
+  <enrollment idStudent="AL129" idSubject="AS089">
+    <grade>4.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL129" idSubject="AS090">
+    <grade>9.71</grade>
+  </enrollment>
+  <enrollment idStudent="AL129" idSubject="AS091">
+    <grade>7.89</grade>
+  </enrollment>
+  <enrollment idStudent="AL129" idSubject="AS092">
+    <grade>8.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL129" idSubject="AS093">
+    <grade>3.53</grade>
+  </enrollment>
+  <enrollment idStudent="AL130" idSubject="AS084">
+    <grade>6.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL130" idSubject="AS085">
+    <grade>8.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL130" idSubject="AS086">
+    <grade>3.34</grade>
+  </enrollment>
+  <enrollment idStudent="AL130" idSubject="AS087">
+    <grade>4.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL130" idSubject="AS088">
+    <grade>8.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL130" idSubject="AS089">
+    <grade>7.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL130" idSubject="AS090">
+    <grade>1.34</grade>
+  </enrollment>
+  <enrollment idStudent="AL130" idSubject="AS091">
+    <grade>9.34</grade>
+  </enrollment>
+  <enrollment idStudent="AL130" idSubject="AS092">
+    <grade>6.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL130" idSubject="AS093">
+    <grade>1.74</grade>
+  </enrollment>
+  <enrollment idStudent="AL133" idSubject="AS084">
+    <grade>6.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL133" idSubject="AS085">
+    <grade>6.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL133" idSubject="AS086">
+    <grade>6.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL133" idSubject="AS087">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL133" idSubject="AS088">
+    <grade>7.37</grade>
+  </enrollment>
+  <enrollment idStudent="AL133" idSubject="AS089">
+    <grade>1.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL133" idSubject="AS090">
+    <grade>6.43</grade>
+  </enrollment>
+  <enrollment idStudent="AL133" idSubject="AS091">
+    <grade>8.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL133" idSubject="AS092">
+    <grade>7.18</grade>
+  </enrollment>
+  <enrollment idStudent="AL133" idSubject="AS093">
+    <grade>3.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL137" idSubject="AS084">
+    <grade>9.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL137" idSubject="AS085">
+    <grade>5.62</grade>
+  </enrollment>
+  <enrollment idStudent="AL137" idSubject="AS086">
+    <grade>8.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL137" idSubject="AS087">
+    <grade>5.92</grade>
+  </enrollment>
+  <enrollment idStudent="AL137" idSubject="AS088">
+    <grade>7.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL137" idSubject="AS089">
+    <grade>3.69</grade>
+  </enrollment>
+  <enrollment idStudent="AL137" idSubject="AS090">
+    <grade>5.37</grade>
+  </enrollment>
+  <enrollment idStudent="AL137" idSubject="AS091">
+    <grade>4.19</grade>
+  </enrollment>
+  <enrollment idStudent="AL137" idSubject="AS092">
+    <grade>1.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL137" idSubject="AS093">
+    <grade>7.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL140" idSubject="AS084">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL140" idSubject="AS085">
+    <grade>8.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL140" idSubject="AS086">
+    <grade>4.26</grade>
+  </enrollment>
+  <enrollment idStudent="AL140" idSubject="AS087">
+    <grade>7.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL140" idSubject="AS088">
+    <grade>9.98</grade>
+  </enrollment>
+  <enrollment idStudent="AL140" idSubject="AS089">
+    <grade>6.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL140" idSubject="AS090">
+    <grade>3.34</grade>
+  </enrollment>
+  <enrollment idStudent="AL140" idSubject="AS091">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL140" idSubject="AS092">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL140" idSubject="AS093">
+    <grade>1.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL144" idSubject="AS084">
+    <grade>7.58</grade>
+  </enrollment>
+  <enrollment idStudent="AL144" idSubject="AS085">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL144" idSubject="AS086">
+    <grade>1.79</grade>
+  </enrollment>
+  <enrollment idStudent="AL144" idSubject="AS087">
+    <grade>7.25</grade>
+  </enrollment>
+  <enrollment idStudent="AL144" idSubject="AS088">
+    <grade>1.57</grade>
+  </enrollment>
+  <enrollment idStudent="AL144" idSubject="AS089">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL144" idSubject="AS090">
+    <grade>1.12</grade>
+  </enrollment>
+  <enrollment idStudent="AL144" idSubject="AS091">
+    <grade>1.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL144" idSubject="AS092">
+    <grade>4.26</grade>
+  </enrollment>
+  <enrollment idStudent="AL144" idSubject="AS093">
+    <grade>3.27</grade>
+  </enrollment>
+  <enrollment idStudent="AL148" idSubject="AS084">
+    <grade>3.76</grade>
+  </enrollment>
+  <enrollment idStudent="AL148" idSubject="AS085">
+    <grade>5.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL148" idSubject="AS086">
+    <grade>3.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL148" idSubject="AS087">
+    <grade>8.46</grade>
+  </enrollment>
+  <enrollment idStudent="AL148" idSubject="AS088">
+    <grade>1.19</grade>
+  </enrollment>
+  <enrollment idStudent="AL148" idSubject="AS089">
+    <grade>6.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL148" idSubject="AS090">
+    <grade>7.79</grade>
+  </enrollment>
+  <enrollment idStudent="AL148" idSubject="AS091">
+    <grade>7.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL148" idSubject="AS092">
+    <grade>5.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL148" idSubject="AS093">
+    <grade>8.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL151" idSubject="AS084">
+    <grade>2.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL151" idSubject="AS085">
+    <grade>5.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL151" idSubject="AS086">
+    <grade>4.66</grade>
+  </enrollment>
+  <enrollment idStudent="AL151" idSubject="AS087">
+    <grade>3.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL151" idSubject="AS088">
+    <grade>4.02</grade>
+  </enrollment>
+  <enrollment idStudent="AL151" idSubject="AS089">
+    <grade>9.98</grade>
+  </enrollment>
+  <enrollment idStudent="AL151" idSubject="AS090">
+    <grade>1.27</grade>
+  </enrollment>
+  <enrollment idStudent="AL151" idSubject="AS091">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL151" idSubject="AS092">
+    <grade>2.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL151" idSubject="AS093">
+    <grade>4.33</grade>
+  </enrollment>
+  <enrollment idStudent="AL159" idSubject="AS084">
+    <grade>9.56</grade>
+  </enrollment>
+  <enrollment idStudent="AL159" idSubject="AS085">
+    <grade>7.59</grade>
+  </enrollment>
+  <enrollment idStudent="AL159" idSubject="AS086">
+    <grade>8.41</grade>
+  </enrollment>
+  <enrollment idStudent="AL159" idSubject="AS087">
+    <grade>1.33</grade>
+  </enrollment>
+  <enrollment idStudent="AL159" idSubject="AS088">
+    <grade>4.84</grade>
+  </enrollment>
+  <enrollment idStudent="AL159" idSubject="AS089">
+    <grade>2.63</grade>
+  </enrollment>
+  <enrollment idStudent="AL159" idSubject="AS090">
+    <grade>7.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL159" idSubject="AS091">
+    <grade>8.54</grade>
+  </enrollment>
+  <enrollment idStudent="AL159" idSubject="AS092">
+    <grade>2.76</grade>
+  </enrollment>
+  <enrollment idStudent="AL159" idSubject="AS093">
+    <grade>3.13</grade>
+  </enrollment>
+  <enrollment idStudent="AL164" idSubject="AS084">
+    <grade>7.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL164" idSubject="AS085">
+    <grade>1.36</grade>
+  </enrollment>
+  <enrollment idStudent="AL164" idSubject="AS086">
+    <grade>6.13</grade>
+  </enrollment>
+  <enrollment idStudent="AL164" idSubject="AS087">
+    <grade>4.72</grade>
+  </enrollment>
+  <enrollment idStudent="AL164" idSubject="AS088">
+    <grade>2.34</grade>
+  </enrollment>
+  <enrollment idStudent="AL164" idSubject="AS089">
+    <grade>3.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL164" idSubject="AS090">
+    <grade>1.81</grade>
+  </enrollment>
+  <enrollment idStudent="AL164" idSubject="AS091">
+    <grade>6.44</grade>
+  </enrollment>
+  <enrollment idStudent="AL164" idSubject="AS092">
+    <grade>4.72</grade>
+  </enrollment>
+  <enrollment idStudent="AL164" idSubject="AS093">
+    <grade>1.33</grade>
+  </enrollment>
+  <enrollment idStudent="AL169" idSubject="AS084">
+    <grade>7.24</grade>
+  </enrollment>
+  <enrollment idStudent="AL169" idSubject="AS085">
+    <grade>5.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL169" idSubject="AS086">
+    <grade>4.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL169" idSubject="AS087">
+    <grade>7.27</grade>
+  </enrollment>
+  <enrollment idStudent="AL169" idSubject="AS088">
+    <grade>6.59</grade>
+  </enrollment>
+  <enrollment idStudent="AL169" idSubject="AS089">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL169" idSubject="AS090">
+    <grade>6.67</grade>
+  </enrollment>
+  <enrollment idStudent="AL169" idSubject="AS091">
+    <grade>2.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL169" idSubject="AS092">
+    <grade>9.06</grade>
+  </enrollment>
+  <enrollment idStudent="AL169" idSubject="AS093">
+    <grade>8.69</grade>
+  </enrollment>
+  <enrollment idStudent="AL176" idSubject="AS084">
+    <grade>6.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL176" idSubject="AS085">
+    <grade>1.16</grade>
+  </enrollment>
+  <enrollment idStudent="AL176" idSubject="AS086">
+    <grade>9.08</grade>
+  </enrollment>
+  <enrollment idStudent="AL176" idSubject="AS087">
+    <grade>9.83</grade>
+  </enrollment>
+  <enrollment idStudent="AL176" idSubject="AS088">
+    <grade>2.74</grade>
+  </enrollment>
+  <enrollment idStudent="AL176" idSubject="AS089">
+    <grade>6.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL176" idSubject="AS090">
+    <grade>8.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL176" idSubject="AS091">
+    <grade>8.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL176" idSubject="AS092">
+    <grade>3.38</grade>
+  </enrollment>
+  <enrollment idStudent="AL176" idSubject="AS093">
+    <grade>3.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL182" idSubject="AS084">
+    <grade>2.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL182" idSubject="AS085">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL182" idSubject="AS086">
+    <grade>9.19</grade>
+  </enrollment>
+  <enrollment idStudent="AL182" idSubject="AS087">
+    <grade>2.31</grade>
+  </enrollment>
+  <enrollment idStudent="AL182" idSubject="AS088">
+    <grade>5.28</grade>
+  </enrollment>
+  <enrollment idStudent="AL182" idSubject="AS089">
+    <grade>3.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL182" idSubject="AS090">
+    <grade>8.95</grade>
+  </enrollment>
+  <enrollment idStudent="AL182" idSubject="AS091">
+    <grade>5.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL182" idSubject="AS092">
+    <grade>2.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL182" idSubject="AS093">
+    <grade>5.66</grade>
+  </enrollment>
+  <enrollment idStudent="AL184" idSubject="AS084">
+    <grade>8.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL184" idSubject="AS085">
+    <grade>4.53</grade>
+  </enrollment>
+  <enrollment idStudent="AL184" idSubject="AS086">
+    <grade>7.65</grade>
+  </enrollment>
+  <enrollment idStudent="AL184" idSubject="AS087">
+    <grade>7.75</grade>
+  </enrollment>
+  <enrollment idStudent="AL184" idSubject="AS088">
+    <grade>5.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL184" idSubject="AS089">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL184" idSubject="AS090">
+    <grade>3.29</grade>
+  </enrollment>
+  <enrollment idStudent="AL184" idSubject="AS091">
+    <grade>5.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL184" idSubject="AS092">
+    <grade>4.05</grade>
+  </enrollment>
+  <enrollment idStudent="AL184" idSubject="AS093">
+    <grade>6.97</grade>
+  </enrollment>
+  <enrollment idStudent="AL188" idSubject="AS084">
+    <grade>7.66</grade>
+  </enrollment>
+  <enrollment idStudent="AL188" idSubject="AS085">
+    <grade>6.11</grade>
+  </enrollment>
+  <enrollment idStudent="AL188" idSubject="AS086">
+    <grade>2.64</grade>
+  </enrollment>
+  <enrollment idStudent="AL188" idSubject="AS087">
+    <grade>3.22</grade>
+  </enrollment>
+  <enrollment idStudent="AL188" idSubject="AS088">
+    <grade>6.73</grade>
+  </enrollment>
+  <enrollment idStudent="AL188" idSubject="AS089">
+    <grade>5.29</grade>
+  </enrollment>
+  <enrollment idStudent="AL188" idSubject="AS090">
+    <grade>3.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL188" idSubject="AS091">
+    <grade>1.26</grade>
+  </enrollment>
+  <enrollment idStudent="AL188" idSubject="AS092">
+    <grade>6.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL188" idSubject="AS093">
+    <grade>6.27</grade>
+  </enrollment>
+  <enrollment idStudent="AL195" idSubject="AS084">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL195" idSubject="AS085">
+    <grade>7.21</grade>
+  </enrollment>
+  <enrollment idStudent="AL195" idSubject="AS086">
+    <grade>9.58</grade>
+  </enrollment>
+  <enrollment idStudent="AL195" idSubject="AS087">
+    <grade>5.48</grade>
+  </enrollment>
+  <enrollment idStudent="AL195" idSubject="AS088">
+    <grade>2.89</grade>
+  </enrollment>
+  <enrollment idStudent="AL195" idSubject="AS089">
+    <grade>4.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL195" idSubject="AS090">
+    <grade>7.56</grade>
+  </enrollment>
+  <enrollment idStudent="AL195" idSubject="AS091">
+    <grade>3.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL195" idSubject="AS092">
+    <grade>5.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL195" idSubject="AS093">
+    <grade>7.05</grade>
+  </enrollment>
+  <enrollment idStudent="AL199" idSubject="AS084">
+    <grade>2.04</grade>
+  </enrollment>
+  <enrollment idStudent="AL199" idSubject="AS085">
+    <grade>3.13</grade>
+  </enrollment>
+  <enrollment idStudent="AL199" idSubject="AS086">
+    <grade>9.01</grade>
+  </enrollment>
+  <enrollment idStudent="AL199" idSubject="AS087">
+    <grade>7.87</grade>
+  </enrollment>
+  <enrollment idStudent="AL199" idSubject="AS088">
+    <grade>4.52</grade>
+  </enrollment>
+  <enrollment idStudent="AL199" idSubject="AS089">
+    <grade>8.35</grade>
+  </enrollment>
+  <enrollment idStudent="AL199" idSubject="AS090">
+    <grade>9.12</grade>
+  </enrollment>
+  <enrollment idStudent="AL199" idSubject="AS091">
+    <grade>7.32</grade>
+  </enrollment>
+  <enrollment idStudent="AL199" idSubject="AS092">
+    <grade>7.71</grade>
+  </enrollment>
+  <enrollment idStudent="AL199" idSubject="AS093">
+    <grade>3.42</grade>
+  </enrollment>
+  <enrollment idStudent="AL009" idSubject="AS100">
+    <grade>2.85</grade>
+  </enrollment>
+  <enrollment idStudent="AL020" idSubject="AS099">
+    <grade>3.18</grade>
+  </enrollment>
+  <enrollment idStudent="AL026" idSubject="AS100">
+    <grade>8.07</grade>
+  </enrollment>
+  <enrollment idStudent="AL029" idSubject="AS097">
+    <grade>9.45</grade>
+  </enrollment>
+  <enrollment idStudent="AL032" idSubject="AS097">
+    <grade>5.86</grade>
+  </enrollment>
+  <enrollment idStudent="AL038" idSubject="AS100">
+    <grade>7.88</grade>
+  </enrollment>
+  <enrollment idStudent="AL048" idSubject="AS099">
+    <grade>2.15</grade>
+  </enrollment>
+  <enrollment idStudent="AL053" idSubject="AS097">
+    <grade>6.77</grade>
+  </enrollment>
+  <enrollment idStudent="AL056" idSubject="AS097">
+    <grade>5.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL057" idSubject="AS099">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL061" idSubject="AS095">
+    <grade>7.56</grade>
+  </enrollment>
+  <enrollment idStudent="AL062" idSubject="AS095">
+    <grade>6.24</grade>
+  </enrollment>
+  <enrollment idStudent="AL066" idSubject="AS097">
+    <grade>7.91</grade>
+  </enrollment>
+  <enrollment idStudent="AL070" idSubject="AS099">
+    <grade>1.48</grade>
+  </enrollment>
+  <enrollment idStudent="AL082" idSubject="AS100">
+    <grade>2.94</grade>
+  </enrollment>
+  <enrollment idStudent="AL085" idSubject="AS099">
+    <grade>3.47</grade>
+  </enrollment>
+  <enrollment idStudent="AL097" idSubject="AS100">
+    <grade>1.74</grade>
+  </enrollment>
+  <enrollment idStudent="AL111" idSubject="AS097">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL125" idSubject="AS095">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL126" idSubject="AS097">
+    <grade>2.96</grade>
+  </enrollment>
+  <enrollment idStudent="AL135" idSubject="AS099">
+    <grade>2.44</grade>
+  </enrollment>
+  <enrollment idStudent="AL143" idSubject="AS099">
+    <grade>7.78</grade>
+  </enrollment>
+  <enrollment idStudent="AL158" idSubject="AS100">
+    <grade>3.51</grade>
+  </enrollment>
+  <enrollment idStudent="AL173" idSubject="AS095">
+    <grade>6.71</grade>
+  </enrollment>
+  <enrollment idStudent="AL174" idSubject="AS095">
+    <grade>10</grade>
+  </enrollment>
+  <enrollment idStudent="AL178" idSubject="AS099">
+    <grade>1.17</grade>
+  </enrollment>
+  <enrollment idStudent="AL181" idSubject="AS095">
+    <grade>3.01</grade>
+  </enrollment>
+  <enrollment idStudent="AL191" idSubject="AS095">
+    <grade>7.55</grade>
+  </enrollment>
+  <enrollment idStudent="AL198" idSubject="AS100">
+    <grade>4.45</grade>
+  </enrollment>
+</enrollments>

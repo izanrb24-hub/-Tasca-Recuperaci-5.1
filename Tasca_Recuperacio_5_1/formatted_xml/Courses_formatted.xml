@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<courses>
+  <course idCourse="1">
+    <descriptiveName>First</descriptiveName>
+    <nSubjects>10</nSubjects>
+  </course>
+  <course idCourse="2">
+    <descriptiveName>Second</descriptiveName>
+    <nSubjects>10</nSubjects>
+  </course>
+  <course idCourse="3">
+    <descriptiveName>Third</descriptiveName>
+    <nSubjects>10</nSubjects>
+  </course>
+  <course idCourse="4">
+    <descriptiveName>Fourth</descriptiveName>
+    <nSubjects>53</nSubjects>
+  </course>
+  <course idCourse="5">
+    <descriptiveName>Master</descriptiveName>
+    <nSubjects>11</nSubjects>
+  </course>
+  <course idCourse="6">
+    <descriptiveName>Doctorate</descriptiveName>
+    <nSubjects>6</nSubjects>
+  </course>
+</courses>
